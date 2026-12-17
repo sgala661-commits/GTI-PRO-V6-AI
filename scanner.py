@@ -6,53 +6,73 @@ from zoneinfo import ZoneInfo
 from angel_client import AngelClient
 from symbol_universe import load_fno_universe
 from market_data import get_market_data
+
+from technical_indicators import calculate_indicators
+from market_filters import (
+    validate_market_data,
+    apply_market_filters
+)
+
 from signal_engine import generate_signal
+from futures_engine import analyze_futures
 
-from config import TIMEFRAMES, SCAN_INTERVAL
+from telegram_alerts import (
+    send_signal_alert,
+    send_scan_summary
+)
 
+from chart_generator import create_signal_chart
+from telegram_charts import send_telegram_chart
+
+from report_manager import save_scan_report
+
+from config import TIMEFRAMES
 
 log = logging.getLogger("GTI_PRO_V6")
-
 IST = ZoneInfo("Asia/Kolkata")
 
 
 def run_scan():
 
-    client = AngelClient()
+    client = None
+
     signals = []
     errors = []
 
+    now = datetime.now(IST)
+
+    report = {
+        "scan_time": now.isoformat(),
+        "stocks_scanned": 0,
+        "signals": [],
+        "errors": []
+    }
+
     try:
+
         log.info("GTI PRO V6 AI scanner starting")
 
-        # 1. Connect to Angel One
+        client = AngelClient()
         client.connect()
 
-        # 2. Load F&O stock universe
         universe = load_fno_universe()
 
         if not universe:
-            raise RuntimeError(
-                "F&O stock universe is empty"
-            )
+            raise RuntimeError("F&O stock universe is empty")
+
+        report["stocks_scanned"] = len(universe)
 
         log.info(
-            "Loaded %d stocks for scanning",
+            "Loaded %d stocks",
             len(universe)
         )
 
-        # 3. Prepare candle date range
-        now = datetime.now(IST)
-
-        to_date = now.strftime(
-            "%Y-%m-%d %H:%M"
-        )
+        to_date = now.strftime("%Y-%m-%d %H:%M")
 
         from_date = (
             now - timedelta(days=5)
         ).strftime("%Y-%m-%d %H:%M")
 
-        # 4. Scan each stock and timeframe
         for instrument in universe:
 
             symbol = instrument["symbol"]
@@ -62,8 +82,9 @@ def run_scan():
             for timeframe in TIMEFRAMES:
 
                 try:
+
                     log.info(
-                        "Scanning %s on %s",
+                        "Scanning %s | %s",
                         symbol,
                         timeframe
                     )
@@ -77,11 +98,32 @@ def run_scan():
                         to_date=to_date
                     )
 
-                    if df.empty or len(df) < 60:
-                        log.warning(
-                            "Insufficient candles for %s",
-                            symbol
+                    valid, message = validate_market_data(df)
+
+                    if not valid:
+
+                        errors.append({
+                            "symbol": symbol,
+                            "timeframe": timeframe,
+                            "error": message
+                        })
+
+                        continue
+
+                    indicators = calculate_indicators(df)
+
+                    filter_result = apply_market_filters(
+                        indicators
+                    )
+
+                    if not filter_result["valid"]:
+
+                        log.info(
+                            "%s filtered: %s",
+                            symbol,
+                            filter_result["reasons"]
                         )
+
                         continue
 
                     result = generate_signal(
@@ -91,10 +133,70 @@ def run_scan():
                         capital=100000
                     )
 
-                    if result:
-                        signals.append(result)
+                    if not result:
+                        continue
+
+                    result["filter_status"] = "PASSED"
+
+                    # Futures premium reference.
+                    # Actual live futures price and OI
+                    # are not yet connected.
+                    last_price = float(
+                        df.iloc[-1]["close"]
+                    )
+
+                    result["futures_analysis"] = (
+                        analyze_futures(
+                            spot_price=last_price,
+                            futures_price=last_price
+                        )
+                    )
+
+                    signals.append(result)
+
+                    if result.get("signal") == "NO TRADE":
+                        continue
+
+                    # Telegram text alert
+                    try:
+                        send_signal_alert(result)
+                    except Exception:
+
+                        log.exception(
+                            "Telegram alert failed: %s",
+                            symbol
+                        )
+
+                    # Generate and send chart
+                    try:
+
+                        chart_path = create_signal_chart(
+                            df=df,
+                            signal=result
+                        )
+
+                        if chart_path:
+
+                            caption = (
+                                f"GTI PRO V6 AI | {symbol}\n"
+                                f"{result.get('signal')}\n"
+                                f"Score: {result.get('score')}/100"
+                            )
+
+                            send_telegram_chart(
+                                chart_path,
+                                caption
+                            )
+
+                    except Exception:
+
+                        log.exception(
+                            "Chart processing failed: %s",
+                            symbol
+                        )
 
                 except Exception as error:
+
                     log.exception(
                         "Error scanning %s",
                         symbol
@@ -102,41 +204,73 @@ def run_scan():
 
                     errors.append({
                         "symbol": symbol,
+                        "timeframe": timeframe,
                         "error": str(error)
                     })
 
-        # 5. Sort signals by score
         signals.sort(
             key=lambda item: item.get("score", 0),
             reverse=True
         )
 
+        report["signals"] = signals
+        report["errors"] = errors
+
+        # Save complete scan report
+        try:
+
+            save_scan_report(report)
+
+        except Exception:
+
+            log.exception("Report saving failed")
+
+        # Send final summary
+        try:
+
+            send_scan_summary(report)
+
+        except Exception:
+
+            log.exception("Telegram summary failed")
+
         log.info(
-            "Scan completed. Total results: %d",
-            len(signals)
+            "Scan completed. Signals: %d | Errors: %d",
+            len(signals),
+            len(errors)
         )
 
-        return {
-            "scan_time": now.isoformat(),
-            "stocks_scanned": len(universe),
-            "signals": signals,
-            "errors": errors
-        }
+        return report
 
-    except Exception:
-        log.exception("Scanner failed")
+    except Exception as error:
 
-        return {
-            "scan_time": datetime.now(IST).isoformat(),
-            "stocks_scanned": 0,
-            "signals": [],
-            "errors": errors + [
-                {"error": "Scanner initialization failed"}
-            ]
-        }
+        log.exception("Scanner initialization failed")
+
+        errors.append({
+            "error": str(error)
+        })
+
+        report["errors"] = errors
+        report["signals"] = signals
+
+        try:
+            save_scan_report(report)
+        except Exception:
+            log.exception("Failure report could not be saved")
+
+        return report
 
     finally:
-        client.disconnect()
+
+        if client is not None:
+
+            try:
+                client.disconnect()
+            except Exception:
+
+                log.exception(
+                    "Angel One disconnect failed"
+                )
 
 
 if __name__ == "__main__":
@@ -146,14 +280,21 @@ if __name__ == "__main__":
         format="%(asctime)s | %(levelname)s | %(message)s"
     )
 
-    report = run_scan()
+    result = run_scan()
 
-    print("\n========== GTI PRO V6 AI ==========")
+    print("\n===== GTI PRO V6 AI REPORT =====")
 
-    for signal in report["signals"]:
-        print(signal)
+    print(
+        "Stocks scanned:",
+        result["stocks_scanned"]
+    )
 
-    print("\n========== SCAN SUMMARY ==========")
-    print("Stocks scanned:", report["stocks_scanned"])
-    print("Signals generated:", len(report["signals"]))
-    print("Errors:", len(report["errors"]))
+    print(
+        "Total signals:",
+        len(result["signals"])
+    )
+
+    print(
+        "Total errors:",
+        len(result["errors"])
+    )
