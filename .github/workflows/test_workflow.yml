@@ -1,5 +1,5 @@
 
-name: GTI PRO V6 AI - Self Test
+name: GTI PRO V6 AI - Full Project Test
 
 on:
   workflow_dispatch:
@@ -8,7 +8,7 @@ on:
       - main
 
 jobs:
-  self-test:
+  project-test:
     runs-on: ubuntu-latest
 
     steps:
@@ -23,8 +23,10 @@ jobs:
       - name: Install Dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install pandas numpy
+          pip install -r requirements.txt
 
-      - name: Run Self Test
-        run: python self_test.py
+      - name: Run Project Test
+        run: python project_test.py
 
+      - name: Run Integration Test
+        run: python integration_test.py
