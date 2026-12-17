@@ -1,58 +1,227 @@
 {
-    "scan_time": "2026-12-17T21:52:49.787186+05:30",
+    "scan_time": "2026-12-17T22:09:42.425916+05:30",
     "stocks_scanned": 5,
-    "signals": [],
-    "errors": [
+    "signals": [
         {
-            "symbol": "011NSETEST-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "error": "Market data is empty"
-        },
-        {
-            "symbol": "011NSETEST-EQ",
+            "symbol": "ABCAPITAL-EQ",
             "timeframe": "FIFTEEN_MINUTE",
-            "error": "Market data is empty"
+            "signal": "NO TRADE",
+            "score": 50,
+            "reasons": [
+                "Bearish EMA alignment",
+                "Negative RSI momentum",
+                "Price below VWAP",
+                "High volume confirmation"
+            ],
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 406.7,
+                "futures_price": 406.7,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
         },
         {
-            "symbol": "021NSETEST-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "error": "Market data is empty"
-        },
-        {
-            "symbol": "021NSETEST-EQ",
+            "symbol": "ADANIENSOL-EQ",
             "timeframe": "FIFTEEN_MINUTE",
-            "error": "Market data is empty"
+            "signal": "NO TRADE",
+            "score": 50,
+            "reasons": [
+                "Bearish EMA alignment",
+                "Negative RSI momentum",
+                "Price below VWAP",
+                "High volume confirmation"
+            ],
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 1313.0,
+                "futures_price": 1313.0,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
         },
         {
-            "symbol": "031NSETEST-EQ",
+            "symbol": "ABCAPITAL-EQ",
             "timeframe": "FIVE_MINUTE",
-            "error": "Market data is empty"
+            "signal": "NO TRADE",
+            "score": 35,
+            "reasons": [
+                "Negative RSI momentum",
+                "Bearish MACD crossover",
+                "Price below VWAP",
+                "High volume confirmation"
+            ],
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 406.7,
+                "futures_price": 406.7,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
         },
         {
-            "symbol": "031NSETEST-EQ",
+            "symbol": "360ONE-EQ",
             "timeframe": "FIFTEEN_MINUTE",
-            "error": "Market data is empty"
+            "signal": "NO TRADE",
+            "score": 30,
+            "reasons": [
+                "Bullish EMA alignment",
+                "Positive RSI momentum",
+                "Price below VWAP",
+                "High volume confirmation"
+            ],
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 1263.0,
+                "futures_price": 1263.0,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
         },
         {
-            "symbol": "041NSETEST-EQ",
+            "symbol": "ABB-EQ",
             "timeframe": "FIVE_MINUTE",
-            "error": "Market data is empty"
+            "signal": "NO TRADE",
+            "score": 30,
+            "reasons": [
+                "Bullish EMA alignment",
+                "Positive RSI momentum",
+                "Price below VWAP",
+                "High volume confirmation"
+            ],
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 7540.0,
+                "futures_price": 7540.0,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
         },
         {
-            "symbol": "041NSETEST-EQ",
+            "symbol": "ABB-EQ",
             "timeframe": "FIFTEEN_MINUTE",
-            "error": "Market data is empty"
+            "signal": "NO TRADE",
+            "score": 30,
+            "reasons": [
+                "Bullish EMA alignment",
+                "Positive RSI momentum",
+                "Price below VWAP",
+                "High volume confirmation"
+            ],
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 7540.0,
+                "futures_price": 7540.0,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
         },
         {
-            "symbol": "051NSETEST-EQ",
+            "symbol": "ACUTAAS-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "signal": "NO TRADE",
+            "score": 20,
+            "reasons": [
+                "Bearish EMA alignment",
+                "Positive RSI momentum",
+                "Bullish MACD crossover",
+                "Price below VWAP",
+                "High volume confirmation"
+            ],
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 4208.0,
+                "futures_price": 4208.0,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
+        },
+        {
+            "symbol": "360ONE-EQ",
             "timeframe": "FIVE_MINUTE",
-            "error": "Market data is empty"
+            "signal": "NO TRADE",
+            "score": 15,
+            "reasons": [
+                "Negative RSI momentum",
+                "Bullish MACD crossover",
+                "Price below VWAP",
+                "High volume confirmation"
+            ],
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 1263.0,
+                "futures_price": 1263.0,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
         },
         {
-            "symbol": "051NSETEST-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
-            "error": "Market data is empty"
+            "symbol": "ACUTAAS-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "signal": "NO TRADE",
+            "score": 0,
+            "reasons": [
+                "Positive RSI momentum",
+                "Price below VWAP",
+                "Fewer than 3 independent confirmations"
+            ],
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 4208.0,
+                "futures_price": 4208.0,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
+        },
+        {
+            "symbol": "ADANIENSOL-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "signal": "NO TRADE",
+            "score": 0,
+            "reasons": [
+                "Positive RSI momentum",
+                "Price below VWAP",
+                "Fewer than 3 independent confirmations"
+            ],
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 1313.0,
+                "futures_price": 1313.0,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
         }
     ],
-    "saved_at": "2026-12-17T16:23:02.813968+00:00"
+    "errors": [],
+    "saved_at": "2026-12-17T16:39:56.732655+00:00"
 }
