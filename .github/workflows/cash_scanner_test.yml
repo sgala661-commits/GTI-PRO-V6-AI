@@ -29,3 +29,5 @@ jobs:
         run: |
           python cash_scanner_test.py
 
+      
+          
