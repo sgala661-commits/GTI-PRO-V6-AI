@@ -1,6 +1,8 @@
 {
-    "scan_time": "2026-12-17T22:09:42.425916+05:30",
+    "scan_time": "2026-12-17T23:51:57.427547+05:30",
     "stocks_scanned": 5,
+    "cash_stocks_available": 0,
+    "cash_stocks_scanned": 0,
     "signals": [
         {
             "symbol": "ABCAPITAL-EQ",
@@ -13,6 +15,7 @@
                 "Price below VWAP",
                 "High volume confirmation"
             ],
+            "market": "F&O",
             "filter_status": "PASSED",
             "futures_analysis": {
                 "spot_price": 406.7,
@@ -35,6 +38,7 @@
                 "Price below VWAP",
                 "High volume confirmation"
             ],
+            "market": "F&O",
             "filter_status": "PASSED",
             "futures_analysis": {
                 "spot_price": 1313.0,
@@ -57,6 +61,7 @@
                 "Price below VWAP",
                 "High volume confirmation"
             ],
+            "market": "F&O",
             "filter_status": "PASSED",
             "futures_analysis": {
                 "spot_price": 406.7,
@@ -79,6 +84,7 @@
                 "Price below VWAP",
                 "High volume confirmation"
             ],
+            "market": "F&O",
             "filter_status": "PASSED",
             "futures_analysis": {
                 "spot_price": 1263.0,
@@ -101,6 +107,7 @@
                 "Price below VWAP",
                 "High volume confirmation"
             ],
+            "market": "F&O",
             "filter_status": "PASSED",
             "futures_analysis": {
                 "spot_price": 7540.0,
@@ -123,6 +130,7 @@
                 "Price below VWAP",
                 "High volume confirmation"
             ],
+            "market": "F&O",
             "filter_status": "PASSED",
             "futures_analysis": {
                 "spot_price": 7540.0,
@@ -146,6 +154,7 @@
                 "Price below VWAP",
                 "High volume confirmation"
             ],
+            "market": "F&O",
             "filter_status": "PASSED",
             "futures_analysis": {
                 "spot_price": 4208.0,
@@ -168,6 +177,7 @@
                 "Price below VWAP",
                 "High volume confirmation"
             ],
+            "market": "F&O",
             "filter_status": "PASSED",
             "futures_analysis": {
                 "spot_price": 1263.0,
@@ -189,6 +199,7 @@
                 "Price below VWAP",
                 "Fewer than 3 independent confirmations"
             ],
+            "market": "F&O",
             "filter_status": "PASSED",
             "futures_analysis": {
                 "spot_price": 4208.0,
@@ -210,6 +221,7 @@
                 "Price below VWAP",
                 "Fewer than 3 independent confirmations"
             ],
+            "market": "F&O",
             "filter_status": "PASSED",
             "futures_analysis": {
                 "spot_price": 1313.0,
@@ -222,6 +234,11 @@
             }
         }
     ],
-    "errors": [],
-    "saved_at": "2026-12-17T16:39:56.732655+00:00"
+    "errors": [
+        {
+            "market": "NSE CASH",
+            "error": "Cash universe is empty"
+        }
+    ],
+    "saved_at": "2026-12-17T18:22:16.943792+00:00"
 }
