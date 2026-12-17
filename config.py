@@ -52,3 +52,28 @@ MAX_RISK_PERCENT = 1.0
 
 # Dashboard Settings
 DASHBOARD_TITLE = "GTI PRO V6 AI Dashboard"
+
+# ==================================
+# CASH MARKET SCANNER SETTINGS
+# ==================================
+
+CASH_SCAN_BATCH_SIZE = 50
+
+CASH_INTRADAY_TIMEFRAMES = [
+    "FIVE_MINUTE",
+    "FIFTEEN_MINUTE"
+]
+
+CASH_SWING_TIMEFRAMES = [
+    "ONE_HOUR",
+    "ONE_DAY"
+]
+
+CASH_ENABLE_INTRADAY = True
+CASH_ENABLE_SWING = True
+
+CASH_MIN_CANDLES = 50
+
+CASH_MIN_VOLUME_RATIO = 1.2
+
+CASH_SCAN_ENABLED = True
