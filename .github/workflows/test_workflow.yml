@@ -30,3 +30,7 @@ jobs:
 
       - name: Run Integration Test
         run: python integration_test.py
+
+      - name: Run Scanner Test
+        run: python scanner_test.py
+
