@@ -1,5 +1,6 @@
 
 import logging
+import re
 import requests
 import pandas as pd
 
@@ -25,9 +26,7 @@ def load_fno_universe():
         instruments = response.json()
 
         if not isinstance(instruments, list):
-            raise ValueError(
-                "Invalid Angel One instrument master response"
-            )
+            raise ValueError("Invalid instrument master response")
 
         df = pd.DataFrame(instruments)
 
@@ -40,41 +39,79 @@ def load_fno_universe():
         }
 
         if not required.issubset(df.columns):
-            raise ValueError(
-                "Instrument master is missing required fields"
+            raise ValueError("Instrument master missing required fields")
+
+        for column in required:
+            df[column] = (
+                df[column]
+                .fillna("")
+                .astype(str)
+                .str.strip()
             )
 
-        # Identify F&O stock names
+        # Actual NSE stock futures only
         futures = df[
             (df["exch_seg"] == "NFO") &
             (df["instrumenttype"] == "FUTSTK")
         ].copy()
 
-        fno_names = set(
-            futures["name"].dropna().astype(str)
-        )
+        futures = futures[
+            futures["name"].str.fullmatch(
+                r"[A-Z0-9&.-]+",
+                na=False
+            )
+        ]
 
-        # Find matching NSE equity instruments
+        futures = futures[
+            ~futures["name"].str.contains(
+                "TEST",
+                case=False,
+                na=False
+            )
+        ]
+
+        fno_names = set(futures["name"].str.upper())
+
+        if not fno_names:
+            raise ValueError("No valid F&O stock names found")
+
+        # Actual NSE equity instruments
         equities = df[
             (df["exch_seg"] == "NSE") &
-            (df["symbol"].astype(str).str.endswith("-EQ"))
+            (df["symbol"].str.endswith("-EQ"))
         ].copy()
 
         equities = equities[
-            equities["name"].astype(str).isin(fno_names)
+            equities["name"].str.upper().isin(fno_names)
+        ]
+
+        # Reject test and invalid instruments
+        equities = equities[
+            ~equities["symbol"].str.contains(
+                "TEST",
+                case=False,
+                na=False
+            )
+        ]
+
+        equities = equities[
+            equities["token"].str.fullmatch(r"\d+", na=False)
+        ]
+
+        equities = equities[
+            equities["name"].str.fullmatch(
+                r"[A-Z0-9&.-]+",
+                na=False
+            )
         ]
 
         equities = equities.drop_duplicates(
             subset=["name"]
         )
 
-        equities = equities.sort_values(
-            "name"
-        )
+        equities = equities.sort_values("name")
 
-        # Initial testing limit
         limit = max(1, int(MAX_STOCKS))
-
         selected = equities.head(limit)
 
         universe = []
@@ -82,21 +119,32 @@ def load_fno_universe():
         for _, row in selected.iterrows():
 
             universe.append({
-                "name": str(row["name"]),
-                "symbol": str(row["symbol"]),
-                "token": str(row["token"]),
+                "name": row["name"],
+                "symbol": row["symbol"],
+                "token": row["token"],
                 "exchange": "NSE"
             })
 
+        if not universe:
+            raise ValueError(
+                "No valid NSE F&O equity instruments found"
+            )
+
         log.info(
-            "Loaded %d F&O equity symbols",
+            "Loaded %d valid F&O equity symbols",
             len(universe)
         )
+
+        for item in universe:
+            log.info(
+                "Selected stock: %s | Token: %s",
+                item["symbol"],
+                item["token"]
+            )
 
         return universe
 
     except Exception:
-        log.exception(
-            "Unable to load F&O symbol universe"
-        )
+        log.exception("Unable to load F&O symbol universe")
         return []
+
