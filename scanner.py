@@ -47,6 +47,7 @@ log = logging.getLogger("GTI_PRO_V6")
 IST = ZoneInfo("Asia/Kolkata")
 
 
+
 def get_closed_cash_candles(df, timeframe, now):
     """Remove candles that have not completed yet."""
 
@@ -60,14 +61,15 @@ def get_closed_cash_candles(df, timeframe, now):
     data = df.copy()
 
     timestamps = pd.to_datetime(
-    data["timestamp"],
-    errors="coerce"
-)
+        data["timestamp"],
+        errors="coerce"
+    )
 
-if timestamps.dt.tz is None:
-    timestamps = timestamps.dt.tz_localize(IST)
-else:
-    timestamps = timestamps.dt.tz_convert(IST)
+    if timestamps.dt.tz is None:
+        timestamps = timestamps.dt.tz_localize(IST)
+    else:
+        timestamps = timestamps.dt.tz_convert(IST)
+
     data["_candle_time"] = timestamps
     data = data.dropna(subset=["_candle_time"])
 
@@ -76,7 +78,6 @@ else:
             data["_candle_time"].dt.normalize()
             + pd.Timedelta(hours=15, minutes=30)
         )
-
     else:
         durations = {
             "FIVE_MINUTE": 5,
@@ -101,6 +102,7 @@ else:
     ).reset_index(drop=True)
 
     return data
+
 
 
 def select_cash_batch(universe, batch_size, now):
