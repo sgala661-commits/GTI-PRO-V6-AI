@@ -11,3 +11,4 @@ python-dotenv
 websocket-client
 pycryptodome
 logzero
+google-genai<3.0.0
