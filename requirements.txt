@@ -1,0 +1,13 @@
+
+smartapi-python
+pyotp
+requests
+pandas
+numpy
+matplotlib
+plotly
+streamlit
+python-dotenv
+websocket-client
+pycryptodome
+logzero
