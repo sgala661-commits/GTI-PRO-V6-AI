@@ -1,0 +1,58 @@
+{
+    "scan_time": "2026-12-17T21:52:49.787186+05:30",
+    "stocks_scanned": 5,
+    "signals": [],
+    "errors": [
+        {
+            "symbol": "011NSETEST-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "symbol": "011NSETEST-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "symbol": "021NSETEST-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "symbol": "021NSETEST-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "symbol": "031NSETEST-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "symbol": "031NSETEST-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "symbol": "041NSETEST-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "symbol": "041NSETEST-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "symbol": "051NSETEST-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "symbol": "051NSETEST-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "error": "Market data is empty"
+        }
+    ],
+    "saved_at": "2026-12-17T16:23:02.813968+00:00"
+}
