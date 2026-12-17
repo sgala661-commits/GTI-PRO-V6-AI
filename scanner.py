@@ -60,13 +60,14 @@ def get_closed_cash_candles(df, timeframe, now):
     data = df.copy()
 
     timestamps = pd.to_datetime(
-        data["timestamp"],
-        errors="coerce",
-        utc=True
-    )
+    data["timestamp"],
+    errors="coerce"
+)
 
+if timestamps.dt.tz is None:
+    timestamps = timestamps.dt.tz_localize(IST)
+else:
     timestamps = timestamps.dt.tz_convert(IST)
-
     data["_candle_time"] = timestamps
     data = data.dropna(subset=["_candle_time"])
 
