@@ -25,6 +25,12 @@ jobs:
           python -m pip install --upgrade pip
           pip install numpy pandas
 
+      - name: Check Scanner Syntax
+        run: |
+          python -m py_compile scanner.py
+          python -m py_compile cash_scanner.py
+          python -m py_compile cash_market_data.py
+
       - name: Run Cash Scanner Tests
         run: |
           python cash_scanner_test.py
@@ -32,5 +38,3 @@ jobs:
       - name: Run Cash Market Data Tests
         run: |
           python cash_market_data_test.py
-          
-          
