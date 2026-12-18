@@ -405,5 +405,82 @@
         "stop_loss": 546.64,
         "target_1": 533.36,
         "target_2": 526.72
+    },
+    {
+        "scan_time": "2026-12-18T16:06:26.724770+05:30",
+        "symbol": "ANURAS-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "STRONG BUY",
+        "score": 100,
+        "entry": 1437.5,
+        "stop_loss": 1434.13,
+        "target_1": 1440.87,
+        "target_2": 1444.23
+    },
+    {
+        "scan_time": "2026-12-18T16:06:26.724770+05:30",
+        "symbol": "ANURAS-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "STRONG BUY",
+        "score": 100,
+        "entry": 1437.5,
+        "stop_loss": 1432.22,
+        "target_1": 1442.78,
+        "target_2": 1448.06
+    },
+    {
+        "scan_time": "2026-12-18T16:06:26.724770+05:30",
+        "symbol": "ABCAPITAL-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "STRONG BUY",
+        "score": 90,
+        "entry": 409.35,
+        "stop_loss": 405.38,
+        "target_1": 413.32,
+        "target_2": 417.29
+    },
+    {
+        "scan_time": "2026-12-18T16:06:26.724770+05:30",
+        "symbol": "AONEGOLD-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 11.63,
+        "stop_loss": 11.67,
+        "target_1": 11.59,
+        "target_2": 11.55
+    },
+    {
+        "scan_time": "2026-12-18T16:06:26.724770+05:30",
+        "symbol": "AONENIFTY-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 10.64,
+        "stop_loss": 10.59,
+        "target_1": 10.69,
+        "target_2": 10.75
+    },
+    {
+        "scan_time": "2026-12-18T16:06:26.724770+05:30",
+        "symbol": "AONESILVER-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 5.69,
+        "stop_loss": 5.72,
+        "target_1": 5.66,
+        "target_2": 5.63
+    },
+    {
+        "scan_time": "2026-12-18T16:06:26.724770+05:30",
+        "symbol": "AONESILVER-EQ",
+        "timeframe": "ONE_HOUR",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 5.68,
+        "stop_loss": 5.74,
+        "target_1": 5.62,
+        "target_2": 5.56
     }
 ]
