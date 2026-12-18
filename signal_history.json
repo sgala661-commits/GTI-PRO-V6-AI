@@ -97,5 +97,82 @@
         "stop_loss": 392.75,
         "target_1": 389.25,
         "target_2": 387.5
+    },
+    {
+        "scan_time": "2026-12-18T09:04:57.990360+05:30",
+        "symbol": "THEMISMED-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "STRONG BUY",
+        "score": 100,
+        "entry": 89.95,
+        "stop_loss": 89.12,
+        "target_1": 90.78,
+        "target_2": 91.6
+    },
+    {
+        "scan_time": "2026-12-18T09:04:57.990360+05:30",
+        "symbol": "THELEELA-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "MODERATE SELL",
+        "score": 75,
+        "entry": 779.5,
+        "stop_loss": 782.91,
+        "target_1": 776.09,
+        "target_2": 772.68
+    },
+    {
+        "scan_time": "2026-12-18T09:04:57.990360+05:30",
+        "symbol": "THYROCARE-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "MODERATE BUY",
+        "score": 75,
+        "entry": 509.25,
+        "stop_loss": 507.61,
+        "target_1": 510.89,
+        "target_2": 512.52
+    },
+    {
+        "scan_time": "2026-12-18T09:04:57.990360+05:30",
+        "symbol": "THEMISMED-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "MODERATE BUY",
+        "score": 70,
+        "entry": 89.95,
+        "stop_loss": 88.7,
+        "target_1": 91.2,
+        "target_2": 92.44
+    },
+    {
+        "scan_time": "2026-12-18T09:04:57.990360+05:30",
+        "symbol": "THERMAX-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 2717.0,
+        "stop_loss": 2708.07,
+        "target_1": 2725.93,
+        "target_2": 2734.86
+    },
+    {
+        "scan_time": "2026-12-18T09:04:57.990360+05:30",
+        "symbol": "THERMAX-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 2717.0,
+        "stop_loss": 2703.2,
+        "target_1": 2730.8,
+        "target_2": 2744.6
+    },
+    {
+        "scan_time": "2026-12-18T09:04:57.990360+05:30",
+        "symbol": "THOMASCOOK-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 134.99,
+        "stop_loss": 135.89,
+        "target_1": 134.09,
+        "target_2": 133.2
     }
 ]
