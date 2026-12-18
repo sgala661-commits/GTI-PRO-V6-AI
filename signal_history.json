@@ -174,5 +174,38 @@
         "stop_loss": 135.89,
         "target_1": 134.09,
         "target_2": 133.2
+    },
+    {
+        "scan_time": "2026-12-18T10:13:41.786769+05:30",
+        "symbol": "TVSSRICHAK-EQ",
+        "timeframe": "ONE_HOUR",
+        "signal": "STRONG SELL",
+        "score": 100,
+        "entry": 4275.0,
+        "stop_loss": 4329.51,
+        "target_1": 4220.49,
+        "target_2": 4165.98
+    },
+    {
+        "scan_time": "2026-12-18T10:13:41.786769+05:30",
+        "symbol": "ACUTAAS-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "MODERATE BUY",
+        "score": 70,
+        "entry": 4294.5,
+        "stop_loss": 4258.55,
+        "target_1": 4330.45,
+        "target_2": 4366.39
+    },
+    {
+        "scan_time": "2026-12-18T10:13:41.786769+05:30",
+        "symbol": "ABCAPITAL-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "MODERATE SELL",
+        "score": 65,
+        "entry": 404.25,
+        "stop_loss": 406.45,
+        "target_1": 402.05,
+        "target_2": 399.84
     }
 ]
