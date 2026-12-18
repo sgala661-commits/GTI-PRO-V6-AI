@@ -19,10 +19,34 @@ def calculate_cash_indicators(df):
         data[col] = pd.to_numeric(data[col], errors="coerce")
 
     data = data.dropna(subset=required).copy()
-    data = data.sort_values("timestamp").reset_index(drop=True) if "timestamp" in data.columns else data.reset_index(drop=True)
+
+    if "timestamp" in data.columns:
+        data = data.sort_values("timestamp").reset_index(drop=True)
+    else:
+        data = data.reset_index(drop=True)
 
     if len(data) < 60:
         raise ValueError("At least 60 candles required")
+
+    # OHLC data integrity
+    valid_ohlc = (
+        (data["open"] > 0) &
+        (data["high"] > 0) &
+        (data["low"] > 0) &
+        (data["close"] > 0) &
+        (data["volume"] >= 0) &
+        (data["high"] >= data["low"]) &
+        (data["high"] >= data["open"]) &
+        (data["high"] >= data["close"]) &
+        (data["low"] <= data["open"]) &
+        (data["low"] <= data["close"])
+    )
+
+    data = data.loc[valid_ohlc].copy()
+    data = data.reset_index(drop=True)
+
+    if len(data) < 60:
+        raise ValueError("Insufficient valid OHLC candles")
 
     close = data["close"]
     high = data["high"]
@@ -55,8 +79,12 @@ def calculate_cash_indicators(df):
     ).mean()
 
     data["avg_volume"] = volume.shift(1).rolling(20).mean()
+
     data["resistance"] = high.shift(1).rolling(20).max()
     data["support"] = low.shift(1).rolling(20).min()
+
+    data["previous_resistance"] = data["resistance"].shift(1)
+    data["previous_support"] = data["support"].shift(1)
 
     data["volume_ratio"] = (
         volume / data["avg_volume"].replace(0, np.nan)
@@ -70,22 +98,29 @@ def analyze_cash_stock(df, symbol, timeframe="FIVE_MINUTE"):
     try:
         data = calculate_cash_indicators(df)
 
-        # Use only completed candles.
-        # Caller must provide completed candles in df.
         current = data.iloc[-1]
+        previous = data.iloc[-2]
 
         price = float(current["close"])
+        previous_close = float(previous["close"])
+
         resistance = float(current["resistance"])
         support = float(current["support"])
+
         ema20 = float(current["ema20"])
         ema50 = float(current["ema50"])
+
         rsi = float(current["rsi"])
         volume_ratio = float(current["volume_ratio"])
         atr = float(current["atr"])
 
+        previous_resistance = float(current["previous_resistance"])
+        previous_support = float(current["previous_support"])
+
         values = [
-            price, resistance, support, ema20,
-            ema50, rsi, volume_ratio, atr
+            price, previous_close, resistance, support,
+            ema20, ema50, rsi, volume_ratio, atr,
+            previous_resistance, previous_support
         ]
 
         if not all(np.isfinite(x) for x in values):
@@ -94,61 +129,113 @@ def analyze_cash_stock(df, symbol, timeframe="FIVE_MINUTE"):
         if min(price, resistance, support, atr) <= 0:
             return None
 
-        breakout = price > resistance
-        breakdown = price < support
+        # FILTER 1: DATA ANOMALY
+        price_jump = abs(
+            (price - previous_close) / previous_close
+        ) * 100
+
+        ema_gap = abs(
+            (price - ema50) / ema50
+        ) * 100
+
+        atr_percent = (atr / price) * 100
+
+        if price_jump > 15:
+            log.warning("%s rejected: abnormal price jump", symbol)
+            return None
+
+        if ema_gap > 20:
+            log.warning("%s rejected: abnormal EMA gap", symbol)
+            return None
+
+        if atr_percent > 20:
+            log.warning("%s rejected: abnormal ATR", symbol)
+            return None
+
+        # FILTER 2: FALSE BREAKOUT / BREAKDOWN
+        breakout = (
+            price > resistance and
+            previous_close <= previous_resistance
+        )
+
+        breakdown = (
+            price < support and
+            previous_close >= previous_support
+        )
 
         bullish_trend = price > ema20 and ema20 > ema50
         bearish_trend = price < ema20 and ema20 < ema50
 
         strong_volume = volume_ratio >= 1.5
+        valid_volume = volume_ratio >= 1.2
 
         score = 0
         signal = "NO TRADE"
         setup = "NONE"
         direction = None
 
+        # FILTER 3: VOLUME CONFIRMATION
         if breakout:
+
+            if not valid_volume:
+                log.info("%s breakout rejected: weak volume", symbol)
+                return None
+
             setup = "BREAKOUT"
             direction = "BUY"
 
             if bullish_trend:
                 score += 25
+
             if strong_volume:
                 score += 30
+
             if 55 <= rsi <= 80:
                 score += 20
+
             score += 25
 
-            if score >= 80:
+            if score >= 80 and strong_volume and bullish_trend:
                 signal = "STRONG BUY"
-            elif score >= 65:
+
+            elif score >= 65 and valid_volume:
                 signal = "MODERATE BUY"
 
         elif breakdown:
+
+            if not valid_volume:
+                log.info("%s breakdown rejected: weak volume", symbol)
+                return None
+
             setup = "BREAKDOWN"
             direction = "SELL"
 
             if bearish_trend:
                 score += 25
+
             if strong_volume:
                 score += 30
+
             if 20 <= rsi <= 45:
                 score += 20
+
             score += 25
 
-            if score >= 80:
+            if score >= 80 and strong_volume and bearish_trend:
                 signal = "STRONG SELL"
-            elif score >= 65:
+
+            elif score >= 65 and valid_volume:
                 signal = "MODERATE SELL"
 
         else:
+
             distance = ((resistance - price) / price) * 100
             downside_distance = ((price - support) / price) * 100
 
             if (
                 0 <= distance <= 1.5
                 and bullish_trend
-                and volume_ratio >= 1.2
+                and valid_volume
                 and 50 <= rsi <= 70
             ):
                 setup = "EARLY BREAKOUT"
@@ -159,7 +246,7 @@ def analyze_cash_stock(df, symbol, timeframe="FIVE_MINUTE"):
             elif (
                 0 <= downside_distance <= 1.5
                 and bearish_trend
-                and volume_ratio >= 1.2
+                and valid_volume
                 and 30 <= rsi <= 50
             ):
                 setup = "EARLY BREAKDOWN"
@@ -177,12 +264,13 @@ def analyze_cash_stock(df, symbol, timeframe="FIVE_MINUTE"):
             stop_loss = entry - risk_distance
             target_1 = entry + risk_distance
             target_2 = entry + (risk_distance * 2)
+
         else:
             stop_loss = entry + risk_distance
             target_1 = entry - risk_distance
             target_2 = entry - (risk_distance * 2)
 
-        if stop_loss <= 0 or target_1 <= 0 or target_2 <= 0:
+        if min(stop_loss, target_1, target_2) <= 0:
             return None
 
         return {
@@ -209,10 +297,14 @@ def analyze_cash_stock(df, symbol, timeframe="FIVE_MINUTE"):
                 else "BEARISH" if bearish_trend
                 else "SIDEWAYS"
             ),
+            "filters": {
+                "data_anomaly": "PASSED",
+                "false_breakout": "PASSED",
+                "volume_confirmation": "PASSED"
+            },
             "paper_trading": True
         }
 
     except Exception:
         log.exception("Cash analysis failed for %s", symbol)
         return None
-
