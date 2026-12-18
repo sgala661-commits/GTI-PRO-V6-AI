@@ -53,10 +53,9 @@ def load_cash_universe():
 
         # NSE cash equity instruments
         equities = df[
-            (df["exch_seg"] == "NSE") &
-            (df["symbol"].str.endswith("-EQ")) &
-            (df["instrumenttype"] == "EQ")
-        ].copy()
+    (df["exch_seg"] == "NSE") &
+    (df["symbol"].str.endswith("-EQ"))
+].copy()
 
         # Reject test and invalid symbols
         equities = equities[
