@@ -339,5 +339,71 @@
         "stop_loss": 102.14,
         "target_1": 100.84,
         "target_2": 100.19
+    },
+    {
+        "scan_time": "2026-12-18T15:37:23.342438+05:30",
+        "symbol": "ALPHAGEO-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "STRONG SELL",
+        "score": 100,
+        "entry": 210.5,
+        "stop_loss": 213.99,
+        "target_1": 207.01,
+        "target_2": 203.53
+    },
+    {
+        "scan_time": "2026-12-18T15:37:23.342438+05:30",
+        "symbol": "ALPL30IETF-EQ",
+        "timeframe": "ONE_HOUR",
+        "signal": "STRONG BUY",
+        "score": 100,
+        "entry": 28.26,
+        "stop_loss": 28.1,
+        "target_1": 28.42,
+        "target_2": 28.57
+    },
+    {
+        "scan_time": "2026-12-18T15:37:23.342438+05:30",
+        "symbol": "ABCAPITAL-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "STRONG BUY",
+        "score": 90,
+        "entry": 409.5,
+        "stop_loss": 405.53,
+        "target_1": 413.47,
+        "target_2": 417.44
+    },
+    {
+        "scan_time": "2026-12-18T15:37:23.342438+05:30",
+        "symbol": "ALPL30IETF-EQ",
+        "timeframe": "ONE_DAY",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 28.29,
+        "stop_loss": 27.69,
+        "target_1": 28.89,
+        "target_2": 29.49
+    },
+    {
+        "scan_time": "2026-12-18T15:37:23.342438+05:30",
+        "symbol": "AMAGI-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 540.0,
+        "stop_loss": 544.59,
+        "target_1": 535.41,
+        "target_2": 530.82
+    },
+    {
+        "scan_time": "2026-12-18T15:37:23.342438+05:30",
+        "symbol": "AMAGI-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 540.0,
+        "stop_loss": 546.64,
+        "target_1": 533.36,
+        "target_2": 526.72
     }
 ]
