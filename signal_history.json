@@ -317,5 +317,27 @@
         "stop_loss": 7250.38,
         "target_1": 7829.62,
         "target_2": 8119.24
+    },
+    {
+        "scan_time": "2026-12-18T14:47:28.940321+05:30",
+        "symbol": "AEROPLANE-EQ",
+        "timeframe": "ONE_DAY",
+        "signal": "MODERATE BUY",
+        "score": 70,
+        "entry": 285.05,
+        "stop_loss": 269.53,
+        "target_1": 300.57,
+        "target_2": 316.08
+    },
+    {
+        "scan_time": "2026-12-18T14:47:28.940321+05:30",
+        "symbol": "AERONEU-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 101.49,
+        "stop_loss": 102.14,
+        "target_1": 100.84,
+        "target_2": 100.19
     }
 ]
