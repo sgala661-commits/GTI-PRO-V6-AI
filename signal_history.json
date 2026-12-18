@@ -1,1 +1,46 @@
-[]
+[
+    {
+        "scan_time": "2026-12-18T07:30:12.322369+05:30",
+        "symbol": "RKFORGE-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "STRONG BUY",
+        "score": 100,
+        "entry": 926.95,
+        "stop_loss": 924.09,
+        "target_1": 929.81,
+        "target_2": 932.67
+    },
+    {
+        "scan_time": "2026-12-18T07:30:12.322369+05:30",
+        "symbol": "RKFORGE-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 926.95,
+        "stop_loss": 919.97,
+        "target_1": 933.93,
+        "target_2": 940.91
+    },
+    {
+        "scan_time": "2026-12-18T07:30:12.322369+05:30",
+        "symbol": "RKSWAMY-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 73.3,
+        "stop_loss": 73.95,
+        "target_1": 72.65,
+        "target_2": 72.01
+    },
+    {
+        "scan_time": "2026-12-18T07:30:12.322369+05:30",
+        "symbol": "RMC-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 178.3,
+        "stop_loss": 179.67,
+        "target_1": 176.93,
+        "target_2": 175.57
+    }
+]
