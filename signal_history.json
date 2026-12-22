@@ -735,5 +735,27 @@
         "stop_loss": 111.33,
         "target_1": 110.67,
         "target_2": 110.34
+    },
+    {
+        "scan_time": "2026-12-22T15:01:48.463932+05:30",
+        "symbol": "M&MFIN-EQ",
+        "timeframe": "ONE_DAY",
+        "signal": "MODERATE SELL",
+        "score": 70,
+        "entry": 258.15,
+        "stop_loss": 269.65,
+        "target_1": 246.65,
+        "target_2": 235.14
+    },
+    {
+        "scan_time": "2026-12-22T15:01:48.463932+05:30",
+        "symbol": "M&M-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 3460.2,
+        "stop_loss": 3477.54,
+        "target_1": 3442.86,
+        "target_2": 3425.51
     }
 ]
