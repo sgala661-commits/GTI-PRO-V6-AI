@@ -658,5 +658,27 @@
         "stop_loss": 192.62,
         "target_1": 190.38,
         "target_2": 189.26
+    },
+    {
+        "scan_time": "2026-12-22T11:04:51.512366+05:30",
+        "symbol": "JINDWORLD-EQ",
+        "timeframe": "ONE_HOUR",
+        "signal": "STRONG SELL",
+        "score": 100,
+        "entry": 33.08,
+        "stop_loss": 33.75,
+        "target_1": 32.41,
+        "target_2": 31.75
+    },
+    {
+        "scan_time": "2026-12-22T11:04:51.512366+05:30",
+        "symbol": "JINDRILL-EQ",
+        "timeframe": "ONE_HOUR",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 486.45,
+        "stop_loss": 493.43,
+        "target_1": 479.47,
+        "target_2": 472.5
     }
 ]
