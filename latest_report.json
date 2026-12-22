@@ -1,66 +1,48 @@
 {
-    "scan_time": "2026-12-22T11:04:51.512366+05:30",
+    "scan_time": "2026-12-22T11:56:56.458557+05:30",
     "stocks_scanned": 5,
     "cash_stocks_available": 2826,
     "cash_stocks_scanned": 5,
     "signals": [
         {
-            "symbol": "JINDWORLD-EQ",
-            "timeframe": "ONE_HOUR",
-            "market": "NSE CASH",
-            "setup": "BREAKDOWN",
-            "signal": "STRONG SELL",
-            "direction": "SELL",
-            "score": 100,
-            "entry": 33.08,
-            "stop_loss": 33.75,
-            "target_1": 32.41,
-            "target_2": 31.75,
-            "atr": 0.44,
-            "resistance": 36.35,
-            "support": 33.81,
-            "ema20": 34.56,
-            "ema50": 35.04,
-            "rsi": 24.8,
-            "volume_ratio": 1.59,
-            "trend": "BEARISH",
-            "filters": {
-                "data_anomaly": "PASSED",
-                "false_breakout": "PASSED",
-                "volume_confirmation": "PASSED"
-            },
-            "paper_trading": true
-        },
-        {
-            "symbol": "JINDRILL-EQ",
-            "timeframe": "ONE_HOUR",
-            "market": "NSE CASH",
-            "setup": "EARLY BREAKDOWN",
-            "signal": "WATCHLIST",
-            "direction": "SELL",
-            "score": 60,
-            "entry": 486.45,
-            "stop_loss": 493.43,
-            "target_1": 479.47,
-            "target_2": 472.5,
-            "atr": 4.65,
-            "resistance": 498.2,
-            "support": 482.25,
-            "ema20": 490.19,
-            "ema50": 494.8,
-            "rsi": 41.34,
-            "volume_ratio": 1.63,
-            "trend": "BEARISH",
-            "filters": {
-                "data_anomaly": "PASSED",
-                "false_breakout": "PASSED",
-                "volume_confirmation": "PASSED"
-            },
-            "paper_trading": true
-        },
-        {
-            "symbol": "360ONE-EQ",
+            "symbol": "ABCAPITAL-EQ",
             "timeframe": "FIVE_MINUTE",
+            "signal": "MODERATE SELL",
+            "direction": "SELL",
+            "score": 65,
+            "entry": 400.55,
+            "stop_loss": 401.88,
+            "target_1": 399.22,
+            "target_2": 397.89,
+            "target_3": 396.56,
+            "quantity": 752,
+            "risk_amount": 1000.0,
+            "reward_risk": 2.0,
+            "trend": "BEARISH",
+            "bos": "BEARISH",
+            "choch": "NONE",
+            "liquidity_sweep": "NONE",
+            "reasons": [
+                "Bearish EMA alignment",
+                "Bearish Break of Structure",
+                "Negative RSI momentum",
+                "Price below VWAP"
+            ],
+            "market": "F&O",
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 400.55,
+                "futures_price": 400.55,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
+        },
+        {
+            "symbol": "ABCAPITAL-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
             "signal": "NO TRADE",
             "score": 45,
             "reasons": [
@@ -71,8 +53,8 @@
             "market": "F&O",
             "filter_status": "PASSED",
             "futures_analysis": {
-                "spot_price": 1239.4,
-                "futures_price": 1239.4,
+                "spot_price": 400.55,
+                "futures_price": 400.55,
                 "premium": 0.0,
                 "premium_percent": 0.0,
                 "oi_signal": "UNAVAILABLE",
@@ -84,19 +66,25 @@
     "errors": [
         {
             "market": "F&O",
+            "symbol": "360ONE-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "market": "F&O",
+            "symbol": "360ONE-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "market": "F&O",
             "symbol": "ABB-EQ",
             "timeframe": "FIVE_MINUTE",
             "error": "Market data is empty"
         },
         {
             "market": "F&O",
-            "symbol": "ABCAPITAL-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "error": "Market data is empty"
-        },
-        {
-            "market": "F&O",
-            "symbol": "ABCAPITAL-EQ",
+            "symbol": "ABB-EQ",
             "timeframe": "FIFTEEN_MINUTE",
             "error": "Market data is empty"
         },
@@ -125,5 +113,5 @@
             "error": "Market data is empty"
         }
     ],
-    "saved_at": "2026-12-22T05:35:28.894334+00:00"
+    "saved_at": "2026-12-22T06:27:29.604160+00:00"
 }
