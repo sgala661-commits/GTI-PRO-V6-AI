@@ -713,5 +713,27 @@
         "stop_loss": 1539.22,
         "target_1": 1572.98,
         "target_2": 1589.87
+    },
+    {
+        "scan_time": "2026-12-22T14:09:00.503245+05:30",
+        "symbol": "ACUTAAS-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "MODERATE BUY",
+        "score": 65,
+        "entry": 4448.5,
+        "stop_loss": 4430.84,
+        "target_1": 4466.16,
+        "target_2": 4483.82
+    },
+    {
+        "scan_time": "2026-12-22T14:09:00.503245+05:30",
+        "symbol": "LICMFGOLD-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 111.0,
+        "stop_loss": 111.33,
+        "target_1": 110.67,
+        "target_2": 110.34
     }
 ]
