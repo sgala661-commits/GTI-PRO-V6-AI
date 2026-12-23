@@ -1,9 +1,77 @@
 {
-    "scan_time": "2026-12-23T10:01:14.801273+05:30",
+    "scan_time": "2026-12-23T10:18:44.409281+05:30",
     "stocks_scanned": 5,
     "cash_stocks_available": 2828,
     "cash_stocks_scanned": 5,
-    "signals": [],
+    "signals": [
+        {
+            "symbol": "ABCAPITAL-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "signal": "NO TRADE",
+            "score": 40,
+            "reasons": [
+                "Bearish Break of Structure",
+                "Negative RSI momentum",
+                "Price below VWAP"
+            ],
+            "market": "F&O",
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 398.3,
+                "futures_price": 398.3,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
+        },
+        {
+            "symbol": "ADANIENSOL-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "signal": "NO TRADE",
+            "score": 5,
+            "reasons": [
+                "Bullish EMA alignment",
+                "Negative RSI momentum",
+                "Price below VWAP",
+                "Fewer than 3 independent confirmations"
+            ],
+            "market": "F&O",
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 1259.4,
+                "futures_price": 1259.4,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
+        },
+        {
+            "symbol": "ABB-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "signal": "NO TRADE",
+            "score": 0,
+            "reasons": [
+                "Positive RSI momentum",
+                "Price below VWAP",
+                "Fewer than 3 independent confirmations"
+            ],
+            "market": "F&O",
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 7501.5,
+                "futures_price": 7501.5,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
+        }
+    ],
     "errors": [
         {
             "market": "F&O",
@@ -13,19 +81,7 @@
         },
         {
             "market": "F&O",
-            "symbol": "ABB-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
-            "error": "Market data is empty"
-        },
-        {
-            "market": "F&O",
-            "symbol": "ABCAPITAL-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "error": "Market data is empty"
-        },
-        {
-            "market": "F&O",
-            "symbol": "ABCAPITAL-EQ",
+            "symbol": "360ONE-EQ",
             "timeframe": "FIFTEEN_MINUTE",
             "error": "Market data is empty"
         },
@@ -38,9 +94,15 @@
         {
             "market": "F&O",
             "symbol": "ACUTAAS-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "market": "F&O",
+            "symbol": "ADANIENSOL-EQ",
             "timeframe": "FIFTEEN_MINUTE",
             "error": "Market data is empty"
         }
     ],
-    "saved_at": "2026-12-23T04:31:51.376134+00:00"
+    "saved_at": "2026-12-23T04:49:22.114844+00:00"
 }
