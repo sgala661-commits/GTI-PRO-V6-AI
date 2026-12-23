@@ -1,262 +1,9 @@
 {
-    "scan_time": "2026-12-22T16:10:25.854468+05:30",
+    "scan_time": "2026-12-23T10:01:14.801273+05:30",
     "stocks_scanned": 5,
-    "cash_stocks_available": 2826,
+    "cash_stocks_available": 2828,
     "cash_stocks_scanned": 5,
-    "signals": [
-        {
-            "symbol": "ACUTAAS-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "signal": "MODERATE BUY",
-            "direction": "BUY",
-            "score": 70,
-            "entry": 4443.5,
-            "stop_loss": 4419.22,
-            "target_1": 4467.78,
-            "target_2": 4492.06,
-            "target_3": 4516.35,
-            "quantity": 41,
-            "risk_amount": 1000.0,
-            "reward_risk": 2.0,
-            "trend": "BULLISH",
-            "bos": "NONE",
-            "choch": "NONE",
-            "liquidity_sweep": "SELL_SIDE_SWEEP",
-            "reasons": [
-                "Bullish EMA alignment",
-                "Sell-side liquidity sweep",
-                "Positive RSI momentum",
-                "Price above VWAP",
-                "High volume confirmation"
-            ],
-            "market": "F&O",
-            "filter_status": "PASSED",
-            "futures_analysis": {
-                "spot_price": 4443.5,
-                "futures_price": 4443.5,
-                "premium": 0.0,
-                "premium_percent": 0.0,
-                "oi_signal": "UNAVAILABLE",
-                "volume_confirmation": "UNAVAILABLE",
-                "interpretation": "INSUFFICIENT DATA"
-            }
-        },
-        {
-            "symbol": "ACUTAAS-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
-            "signal": "MODERATE BUY",
-            "direction": "BUY",
-            "score": 65,
-            "entry": 4443.5,
-            "stop_loss": 4402.83,
-            "target_1": 4484.17,
-            "target_2": 4524.85,
-            "target_3": 4565.52,
-            "quantity": 24,
-            "risk_amount": 1000.0,
-            "reward_risk": 2.0,
-            "trend": "BULLISH",
-            "bos": "BULLISH",
-            "choch": "NONE",
-            "liquidity_sweep": "NONE",
-            "reasons": [
-                "Bullish EMA alignment",
-                "Bullish Break of Structure",
-                "Positive RSI momentum",
-                "Price above VWAP"
-            ],
-            "market": "F&O",
-            "filter_status": "PASSED",
-            "futures_analysis": {
-                "spot_price": 4443.5,
-                "futures_price": 4443.5,
-                "premium": 0.0,
-                "premium_percent": 0.0,
-                "oi_signal": "UNAVAILABLE",
-                "volume_confirmation": "UNAVAILABLE",
-                "interpretation": "INSUFFICIENT DATA"
-            }
-        },
-        {
-            "symbol": "MAZDOCK-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "market": "NSE CASH",
-            "setup": "EARLY BREAKOUT",
-            "signal": "WATCHLIST",
-            "direction": "BUY",
-            "score": 60,
-            "entry": 1916.5,
-            "stop_loss": 1907.49,
-            "target_1": 1925.51,
-            "target_2": 1934.51,
-            "atr": 6.0,
-            "resistance": 1925.0,
-            "support": 1883.0,
-            "ema20": 1906.88,
-            "ema50": 1896.74,
-            "rsi": 66.28,
-            "volume_ratio": 2.14,
-            "trend": "BULLISH",
-            "filters": {
-                "data_anomaly": "PASSED",
-                "false_breakout": "PASSED",
-                "volume_confirmation": "PASSED"
-            },
-            "paper_trading": true
-        },
-        {
-            "symbol": "MAZDOCK-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
-            "market": "NSE CASH",
-            "setup": "EARLY BREAKOUT",
-            "signal": "WATCHLIST",
-            "direction": "BUY",
-            "score": 60,
-            "entry": 1916.5,
-            "stop_loss": 1900.95,
-            "target_1": 1932.05,
-            "target_2": 1947.61,
-            "atr": 10.37,
-            "resistance": 1922.1,
-            "support": 1867.4,
-            "ema20": 1896.84,
-            "ema50": 1890.52,
-            "rsi": 66.08,
-            "volume_ratio": 2.31,
-            "trend": "BULLISH",
-            "filters": {
-                "data_anomaly": "PASSED",
-                "false_breakout": "PASSED",
-                "volume_confirmation": "PASSED"
-            },
-            "paper_trading": true
-        },
-        {
-            "symbol": "MBAPL-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
-            "market": "NSE CASH",
-            "setup": "EARLY BREAKDOWN",
-            "signal": "WATCHLIST",
-            "direction": "SELL",
-            "score": 60,
-            "entry": 193.1,
-            "stop_loss": 194.06,
-            "target_1": 192.14,
-            "target_2": 191.17,
-            "atr": 0.64,
-            "resistance": 194.29,
-            "support": 192.21,
-            "ema20": 193.27,
-            "ema50": 193.73,
-            "rsi": 44.84,
-            "volume_ratio": 3.49,
-            "trend": "BEARISH",
-            "filters": {
-                "data_anomaly": "PASSED",
-                "false_breakout": "PASSED",
-                "volume_confirmation": "PASSED"
-            },
-            "paper_trading": true
-        },
-        {
-            "symbol": "MCCHRLS-B-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
-            "market": "NSE CASH",
-            "setup": "EARLY BREAKOUT",
-            "signal": "WATCHLIST",
-            "direction": "BUY",
-            "score": 60,
-            "entry": 620.0,
-            "stop_loss": 594.2,
-            "target_1": 645.8,
-            "target_2": 671.59,
-            "atr": 17.2,
-            "resistance": 624.95,
-            "support": 553.0,
-            "ema20": 592.88,
-            "ema50": 586.86,
-            "rsi": 59.72,
-            "volume_ratio": 22.04,
-            "trend": "BULLISH",
-            "filters": {
-                "data_anomaly": "PASSED",
-                "false_breakout": "PASSED",
-                "volume_confirmation": "PASSED"
-            },
-            "paper_trading": true
-        },
-        {
-            "symbol": "ADANIENSOL-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
-            "signal": "NO TRADE",
-            "score": 50,
-            "reasons": [
-                "Bearish EMA alignment",
-                "Buy-side liquidity sweep",
-                "Positive RSI momentum",
-                "Price below VWAP",
-                "High volume confirmation"
-            ],
-            "market": "F&O",
-            "filter_status": "PASSED",
-            "futures_analysis": {
-                "spot_price": 1265.5,
-                "futures_price": 1265.5,
-                "premium": 0.0,
-                "premium_percent": 0.0,
-                "oi_signal": "UNAVAILABLE",
-                "volume_confirmation": "UNAVAILABLE",
-                "interpretation": "INSUFFICIENT DATA"
-            }
-        },
-        {
-            "symbol": "ABCAPITAL-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "signal": "NO TRADE",
-            "score": 45,
-            "reasons": [
-                "Buy-side liquidity sweep",
-                "Negative RSI momentum",
-                "Price below VWAP",
-                "High volume confirmation"
-            ],
-            "market": "F&O",
-            "filter_status": "PASSED",
-            "futures_analysis": {
-                "spot_price": 399.6,
-                "futures_price": 399.6,
-                "premium": 0.0,
-                "premium_percent": 0.0,
-                "oi_signal": "UNAVAILABLE",
-                "volume_confirmation": "UNAVAILABLE",
-                "interpretation": "INSUFFICIENT DATA"
-            }
-        },
-        {
-            "symbol": "ADANIENSOL-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "signal": "NO TRADE",
-            "score": 10,
-            "reasons": [
-                "Bullish EMA alignment",
-                "Buy-side liquidity sweep",
-                "Positive RSI momentum",
-                "Price below VWAP",
-                "High volume confirmation"
-            ],
-            "market": "F&O",
-            "filter_status": "PASSED",
-            "futures_analysis": {
-                "spot_price": 1265.5,
-                "futures_price": 1265.5,
-                "premium": 0.0,
-                "premium_percent": 0.0,
-                "oi_signal": "UNAVAILABLE",
-                "volume_confirmation": "UNAVAILABLE",
-                "interpretation": "INSUFFICIENT DATA"
-            }
-        }
-    ],
+    "signals": [],
     "errors": [
         {
             "market": "F&O",
@@ -266,18 +13,6 @@
         },
         {
             "market": "F&O",
-            "symbol": "360ONE-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
-            "error": "Market data is empty"
-        },
-        {
-            "market": "F&O",
-            "symbol": "ABB-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "error": "Market data is empty"
-        },
-        {
-            "market": "F&O",
             "symbol": "ABB-EQ",
             "timeframe": "FIFTEEN_MINUTE",
             "error": "Market data is empty"
@@ -285,9 +20,27 @@
         {
             "market": "F&O",
             "symbol": "ABCAPITAL-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "market": "F&O",
+            "symbol": "ABCAPITAL-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "market": "F&O",
+            "symbol": "ACUTAAS-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "market": "F&O",
+            "symbol": "ACUTAAS-EQ",
             "timeframe": "FIFTEEN_MINUTE",
             "error": "Market data is empty"
         }
     ],
-    "saved_at": "2026-12-22T10:41:05.492394+00:00"
+    "saved_at": "2026-12-23T04:31:51.376134+00:00"
 }
