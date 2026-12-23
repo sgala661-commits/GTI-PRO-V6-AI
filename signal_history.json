@@ -867,5 +867,16 @@
         "stop_loss": 594.2,
         "target_1": 645.8,
         "target_2": 671.59
+    },
+    {
+        "scan_time": "2026-12-23T11:06:25.523549+05:30",
+        "symbol": "VEDL-EQ",
+        "timeframe": "ONE_HOUR",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 222.9,
+        "stop_loss": 225.44,
+        "target_1": 220.36,
+        "target_2": 217.82
     }
 ]
