@@ -1120,5 +1120,49 @@
         "stop_loss": 13282.99,
         "target_1": 13177.01,
         "target_2": 13124.01
+    },
+    {
+        "scan_time": "2026-12-24T16:02:35.903519+05:30",
+        "symbol": "MIDCAPIETF-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "MODERATE BUY",
+        "score": 75,
+        "entry": 23.18,
+        "stop_loss": 23.14,
+        "target_1": 23.22,
+        "target_2": 23.26
+    },
+    {
+        "scan_time": "2026-12-24T16:02:35.903519+05:30",
+        "symbol": "ABB-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "MODERATE BUY",
+        "score": 70,
+        "entry": 7570.0,
+        "stop_loss": 7550.96,
+        "target_1": 7589.04,
+        "target_2": 7608.08
+    },
+    {
+        "scan_time": "2026-12-24T16:02:35.903519+05:30",
+        "symbol": "ACUTAAS-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "MODERATE BUY",
+        "score": 65,
+        "entry": 4540.0,
+        "stop_loss": 4508.46,
+        "target_1": 4571.54,
+        "target_2": 4603.08
+    },
+    {
+        "scan_time": "2026-12-24T16:02:35.903519+05:30",
+        "symbol": "MIDCAPETF-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 22.88,
+        "stop_loss": 22.96,
+        "target_1": 22.8,
+        "target_2": 22.73
     }
 ]
