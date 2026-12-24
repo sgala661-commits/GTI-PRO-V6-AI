@@ -1,25 +1,61 @@
 {
-    "scan_time": "2026-12-24T10:01:41.876936+05:30",
+    "scan_time": "2026-12-24T10:19:42.629362+05:30",
     "stocks_scanned": 5,
     "cash_stocks_available": 2829,
     "cash_stocks_scanned": 5,
     "signals": [
         {
             "symbol": "ABB-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "signal": "MODERATE BUY",
+            "direction": "BUY",
+            "score": 65,
+            "entry": 7594.5,
+            "stop_loss": 7547.36,
+            "target_1": 7641.64,
+            "target_2": 7688.77,
+            "target_3": 7735.91,
+            "quantity": 21,
+            "risk_amount": 1000.0,
+            "reward_risk": 2.0,
+            "trend": "BULLISH",
+            "bos": "BULLISH",
+            "choch": "NONE",
+            "liquidity_sweep": "NONE",
+            "reasons": [
+                "Bullish EMA alignment",
+                "Bullish Break of Structure",
+                "Positive RSI momentum",
+                "Price above VWAP"
+            ],
+            "market": "F&O",
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 7594.5,
+                "futures_price": 7594.5,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
+        },
+        {
+            "symbol": "ABCAPITAL-EQ",
             "timeframe": "FIVE_MINUTE",
             "signal": "NO TRADE",
             "score": 25,
             "reasons": [
                 "Bullish EMA alignment",
-                "Negative RSI momentum",
-                "Price above VWAP",
+                "Positive RSI momentum",
+                "Price below VWAP",
                 "Fewer than 3 independent confirmations"
             ],
             "market": "F&O",
             "filter_status": "PASSED",
             "futures_analysis": {
-                "spot_price": 7545.5,
-                "futures_price": 7545.5,
+                "spot_price": 401.0,
+                "futures_price": 401.0,
                 "premium": 0.0,
                 "premium_percent": 0.0,
                 "oi_signal": "UNAVAILABLE",
@@ -37,19 +73,13 @@
         },
         {
             "market": "F&O",
+            "symbol": "360ONE-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "market": "F&O",
             "symbol": "ABB-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
-            "error": "Market data is empty"
-        },
-        {
-            "market": "F&O",
-            "symbol": "ABCAPITAL-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
-            "error": "Market data is empty"
-        },
-        {
-            "market": "F&O",
-            "symbol": "ACUTAAS-EQ",
             "timeframe": "FIVE_MINUTE",
             "error": "Market data is empty"
         },
@@ -64,7 +94,13 @@
             "symbol": "ADANIENSOL-EQ",
             "timeframe": "FIVE_MINUTE",
             "error": "Market data is empty"
+        },
+        {
+            "market": "F&O",
+            "symbol": "ADANIENSOL-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "error": "Market data is empty"
         }
     ],
-    "saved_at": "2026-12-24T04:32:21.259614+00:00"
+    "saved_at": "2026-12-24T04:50:24.364595+00:00"
 }
