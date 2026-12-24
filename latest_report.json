@@ -1,27 +1,54 @@
 {
-    "scan_time": "2026-12-24T14:11:33.129628+05:30",
+    "scan_time": "2026-12-24T15:05:04.821569+05:30",
     "stocks_scanned": 5,
     "cash_stocks_available": 2829,
     "cash_stocks_scanned": 5,
     "signals": [
         {
-            "symbol": "LUXIND-EQ",
-            "timeframe": "ONE_HOUR",
+            "symbol": "MARUTI-EQ",
+            "timeframe": "FIVE_MINUTE",
             "market": "NSE CASH",
             "setup": "EARLY BREAKDOWN",
             "signal": "WATCHLIST",
             "direction": "SELL",
             "score": 60,
-            "entry": 1127.7,
-            "stop_loss": 1142.95,
-            "target_1": 1112.45,
-            "target_2": 1097.21,
-            "atr": 10.16,
-            "resistance": 1167.7,
-            "support": 1121.2,
-            "ema20": 1145.51,
-            "ema50": 1155.96,
-            "rsi": 34.48,
+            "entry": 13224.0,
+            "stop_loss": 13252.35,
+            "target_1": 13195.65,
+            "target_2": 13167.29,
+            "atr": 18.9,
+            "resistance": 13298.0,
+            "support": 13203.0,
+            "ema20": 13243.67,
+            "ema50": 13275.4,
+            "rsi": 37.7,
+            "volume_ratio": 1.25,
+            "trend": "BEARISH",
+            "filters": {
+                "data_anomaly": "PASSED",
+                "false_breakout": "PASSED",
+                "volume_confirmation": "PASSED"
+            },
+            "paper_trading": true
+        },
+        {
+            "symbol": "MARUTI-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "market": "NSE CASH",
+            "setup": "EARLY BREAKDOWN",
+            "signal": "WATCHLIST",
+            "direction": "SELL",
+            "score": 60,
+            "entry": 13230.0,
+            "stop_loss": 13282.99,
+            "target_1": 13177.01,
+            "target_2": 13124.01,
+            "atr": 35.33,
+            "resistance": 13415.0,
+            "support": 13203.0,
+            "ema20": 13283.72,
+            "ema50": 13350.34,
+            "rsi": 32.17,
             "volume_ratio": 1.27,
             "trend": "BEARISH",
             "filters": {
@@ -32,44 +59,77 @@
             "paper_trading": true
         },
         {
-            "symbol": "LYKALABS-EQ",
-            "timeframe": "ONE_HOUR",
-            "market": "NSE CASH",
-            "setup": "EARLY BREAKDOWN",
-            "signal": "WATCHLIST",
-            "direction": "SELL",
-            "score": 60,
-            "entry": 72.0,
-            "stop_loss": 74.28,
-            "target_1": 69.72,
-            "target_2": 67.44,
-            "atr": 1.52,
-            "resistance": 76.3,
-            "support": 72.0,
-            "ema20": 73.72,
-            "ema50": 74.63,
-            "rsi": 37.39,
-            "volume_ratio": 3.27,
-            "trend": "BEARISH",
-            "filters": {
-                "data_anomaly": "PASSED",
-                "false_breakout": "PASSED",
-                "volume_confirmation": "PASSED"
-            },
-            "paper_trading": true
+            "symbol": "360ONE-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "signal": "NO TRADE",
+            "score": 55,
+            "reasons": [
+                "Bearish EMA alignment",
+                "Bearish Break of Structure",
+                "Price below VWAP"
+            ],
+            "market": "F&O",
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 1236.8,
+                "futures_price": 1236.8,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
+        },
+        {
+            "symbol": "360ONE-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "signal": "NO TRADE",
+            "score": 55,
+            "reasons": [
+                "Bearish EMA alignment",
+                "Bearish Break of Structure",
+                "Price below VWAP"
+            ],
+            "market": "F&O",
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 1236.8,
+                "futures_price": 1236.8,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
+        },
+        {
+            "symbol": "ADANIENSOL-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "signal": "NO TRADE",
+            "score": 25,
+            "reasons": [
+                "Positive RSI momentum",
+                "Price above VWAP",
+                "High volume confirmation"
+            ],
+            "market": "F&O",
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 1260.8,
+                "futures_price": 1260.8,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
         }
     ],
     "errors": [
         {
             "market": "F&O",
-            "symbol": "360ONE-EQ",
+            "symbol": "ABB-EQ",
             "timeframe": "FIVE_MINUTE",
-            "error": "Market data is empty"
-        },
-        {
-            "market": "F&O",
-            "symbol": "360ONE-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
             "error": "Market data is empty"
         },
         {
@@ -109,5 +169,5 @@
             "error": "Market data is empty"
         }
     ],
-    "saved_at": "2026-12-24T08:42:07.648666+00:00"
+    "saved_at": "2026-12-24T09:35:38.890849+00:00"
 }

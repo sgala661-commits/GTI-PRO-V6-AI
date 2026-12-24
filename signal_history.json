@@ -1098,5 +1098,27 @@
         "stop_loss": 74.28,
         "target_1": 69.72,
         "target_2": 67.44
+    },
+    {
+        "scan_time": "2026-12-24T15:05:04.821569+05:30",
+        "symbol": "MARUTI-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 13224.0,
+        "stop_loss": 13252.35,
+        "target_1": 13195.65,
+        "target_2": 13167.29
+    },
+    {
+        "scan_time": "2026-12-24T15:05:04.821569+05:30",
+        "symbol": "MARUTI-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 13230.0,
+        "stop_loss": 13282.99,
+        "target_1": 13177.01,
+        "target_2": 13124.01
     }
 ]
