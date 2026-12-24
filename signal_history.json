@@ -1164,5 +1164,82 @@
         "stop_loss": 22.96,
         "target_1": 22.8,
         "target_2": 22.73
+    },
+    {
+        "scan_time": "2026-12-24T16:15:14.672697+05:30",
+        "symbol": "ABB-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "STRONG BUY",
+        "score": 90,
+        "entry": 7570.0,
+        "stop_loss": 7536.93,
+        "target_1": 7603.07,
+        "target_2": 7636.14
+    },
+    {
+        "scan_time": "2026-12-24T16:15:14.672697+05:30",
+        "symbol": "ABB-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "MODERATE BUY",
+        "score": 70,
+        "entry": 7570.0,
+        "stop_loss": 7550.96,
+        "target_1": 7589.04,
+        "target_2": 7608.08
+    },
+    {
+        "scan_time": "2026-12-24T16:15:14.672697+05:30",
+        "symbol": "ACUTAAS-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "MODERATE BUY",
+        "score": 65,
+        "entry": 4540.0,
+        "stop_loss": 4508.46,
+        "target_1": 4571.54,
+        "target_2": 4603.08
+    },
+    {
+        "scan_time": "2026-12-24T16:15:14.672697+05:30",
+        "symbol": "MKEXIM-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 45.33,
+        "stop_loss": 46.08,
+        "target_1": 44.58,
+        "target_2": 43.83
+    },
+    {
+        "scan_time": "2026-12-24T16:15:14.672697+05:30",
+        "symbol": "MKEXIM-EQ",
+        "timeframe": "ONE_HOUR",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 45.33,
+        "stop_loss": 47.22,
+        "target_1": 43.44,
+        "target_2": 41.55
+    },
+    {
+        "scan_time": "2026-12-24T16:15:14.672697+05:30",
+        "symbol": "MKJEWELS-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 179.5,
+        "stop_loss": 178.19,
+        "target_1": 180.81,
+        "target_2": 182.13
+    },
+    {
+        "scan_time": "2026-12-24T16:15:14.672697+05:30",
+        "symbol": "MMFL-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 693.0,
+        "stop_loss": 700.01,
+        "target_1": 685.99,
+        "target_2": 678.98
     }
 ]
