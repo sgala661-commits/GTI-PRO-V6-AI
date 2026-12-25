@@ -1417,5 +1417,38 @@
         "stop_loss": 1618.35,
         "target_1": 1578.05,
         "target_2": 1557.89
+    },
+    {
+        "scan_time": "2026-12-25T14:15:08.902333+05:30",
+        "symbol": "DATAMATICS-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "STRONG SELL",
+        "score": 100,
+        "entry": 658.1,
+        "stop_loss": 660.79,
+        "target_1": 655.41,
+        "target_2": 652.72
+    },
+    {
+        "scan_time": "2026-12-25T14:15:08.902333+05:30",
+        "symbol": "DATAMATICS-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "MODERATE SELL",
+        "score": 75,
+        "entry": 658.1,
+        "stop_loss": 662.71,
+        "target_1": 653.49,
+        "target_2": 648.88
+    },
+    {
+        "scan_time": "2026-12-25T14:15:08.902333+05:30",
+        "symbol": "DAMCAPITAL-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 130.31,
+        "stop_loss": 131.35,
+        "target_1": 129.27,
+        "target_2": 128.24
     }
 ]
