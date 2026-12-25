@@ -1318,5 +1318,49 @@
         "stop_loss": 3453.06,
         "target_1": 3429.94,
         "target_2": 3418.39
+    },
+    {
+        "scan_time": "2026-12-25T11:14:26.060027+05:30",
+        "symbol": "BLUECLOUDS-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "MODERATE BUY",
+        "score": 75,
+        "entry": 13.15,
+        "stop_loss": 13.02,
+        "target_1": 13.28,
+        "target_2": 13.42
+    },
+    {
+        "scan_time": "2026-12-25T11:14:26.060027+05:30",
+        "symbol": "BLUECLOUDS-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "MODERATE BUY",
+        "score": 75,
+        "entry": 13.15,
+        "stop_loss": 12.96,
+        "target_1": 13.34,
+        "target_2": 13.54
+    },
+    {
+        "scan_time": "2026-12-25T11:14:26.060027+05:30",
+        "symbol": "BLUECOAST-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 20.0,
+        "stop_loss": 20.66,
+        "target_1": 19.34,
+        "target_2": 18.67
+    },
+    {
+        "scan_time": "2026-12-25T11:14:26.060027+05:30",
+        "symbol": "BLUEDART-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 4596.0,
+        "stop_loss": 4532.94,
+        "target_1": 4659.06,
+        "target_2": 4722.12
     }
 ]
