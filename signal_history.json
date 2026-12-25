@@ -1395,5 +1395,27 @@
         "stop_loss": 492.33,
         "target_1": 445.17,
         "target_2": 421.59
+    },
+    {
+        "scan_time": "2026-12-25T13:22:27.500924+05:30",
+        "symbol": "COHANCE-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 600.0,
+        "stop_loss": 603.89,
+        "target_1": 596.11,
+        "target_2": 592.22
+    },
+    {
+        "scan_time": "2026-12-25T13:22:27.500924+05:30",
+        "symbol": "COLPAL-EQ",
+        "timeframe": "ONE_HOUR",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 1598.2,
+        "stop_loss": 1618.35,
+        "target_1": 1578.05,
+        "target_2": 1557.89
     }
 ]
