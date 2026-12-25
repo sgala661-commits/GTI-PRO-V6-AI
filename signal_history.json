@@ -1241,5 +1241,82 @@
         "stop_loss": 700.01,
         "target_1": 685.99,
         "target_2": 678.98
+    },
+    {
+        "scan_time": "2026-12-25T10:04:47.521580+05:30",
+        "symbol": "BASF-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "MODERATE SELL",
+        "score": 75,
+        "entry": 2879.9,
+        "stop_loss": 2893.46,
+        "target_1": 2866.34,
+        "target_2": 2852.78
+    },
+    {
+        "scan_time": "2026-12-25T10:04:47.521580+05:30",
+        "symbol": "BATAINDIA-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "MODERATE BUY",
+        "score": 75,
+        "entry": 585.9,
+        "stop_loss": 583.79,
+        "target_1": 588.01,
+        "target_2": 590.12
+    },
+    {
+        "scan_time": "2026-12-25T10:04:47.521580+05:30",
+        "symbol": "BASF-EQ",
+        "timeframe": "ONE_DAY",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 2894.4,
+        "stop_loss": 2997.97,
+        "target_1": 2790.83,
+        "target_2": 2687.27
+    },
+    {
+        "scan_time": "2026-12-25T10:04:47.521580+05:30",
+        "symbol": "BATLIBOI-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 78.6,
+        "stop_loss": 80.19,
+        "target_1": 77.01,
+        "target_2": 75.42
+    },
+    {
+        "scan_time": "2026-12-25T10:04:47.521580+05:30",
+        "symbol": "BATLIBOI-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 78.6,
+        "stop_loss": 80.47,
+        "target_1": 76.73,
+        "target_2": 74.87
+    },
+    {
+        "scan_time": "2026-12-25T10:04:47.521580+05:30",
+        "symbol": "BAYERCROP-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 3441.5,
+        "stop_loss": 3446.63,
+        "target_1": 3436.37,
+        "target_2": 3431.24
+    },
+    {
+        "scan_time": "2026-12-25T10:04:47.521580+05:30",
+        "symbol": "BAYERCROP-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 3441.5,
+        "stop_loss": 3453.06,
+        "target_1": 3429.94,
+        "target_2": 3418.39
     }
 ]
