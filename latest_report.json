@@ -1,13 +1,13 @@
 {
-    "scan_time": "2026-12-25T15:56:03.754335+05:30",
+    "scan_time": "2026-12-25T16:08:54.087897+05:30",
     "stocks_scanned": 0,
     "cash_stocks_available": 0,
     "cash_stocks_scanned": 0,
     "signals": [],
     "errors": [
         {
-            "error": "HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/auth/angelbroking/user/v1/loginByPassword (Caused by ConnectTimeoutError(<HTTPSConnection(host='apiconnect.angelone.in', port=443) at 0x7f2e706f8290>, 'Connection to apiconnect.angelone.in timed out. (connect timeout=7)'))"
+            "error": "HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/auth/angelbroking/user/v1/loginByPassword (Caused by ConnectTimeoutError(<HTTPSConnection(host='apiconnect.angelone.in', port=443) at 0x7f8e247689d0>, 'Connection to apiconnect.angelone.in timed out. (connect timeout=7)'))"
         }
     ],
-    "saved_at": "2026-12-25T10:26:10.770306+00:00"
+    "saved_at": "2026-12-25T10:39:01.132293+00:00"
 }
