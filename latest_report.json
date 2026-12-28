@@ -1,29 +1,29 @@
 {
-    "scan_time": "2026-12-28T10:16:01.718818+05:30",
+    "scan_time": "2026-12-28T10:32:09.469999+05:30",
     "stocks_scanned": 5,
     "cash_stocks_available": 2843,
     "cash_stocks_scanned": 5,
     "signals": [
         {
-            "symbol": "NIRAJISPAT-EQ",
+            "symbol": "NOVAAGRI-EQ",
             "timeframe": "ONE_HOUR",
             "market": "NSE CASH",
-            "setup": "BREAKDOWN",
-            "signal": "MODERATE SELL",
+            "setup": "EARLY BREAKDOWN",
+            "signal": "WATCHLIST",
             "direction": "SELL",
-            "score": 75,
-            "entry": 283.0,
-            "stop_loss": 294.8,
-            "target_1": 271.2,
-            "target_2": 259.4,
-            "atr": 7.87,
-            "resistance": 330.6,
-            "support": 283.5,
-            "ema20": 300.65,
-            "ema50": 299.33,
-            "rsi": 32.84,
-            "volume_ratio": 6.02,
-            "trend": "SIDEWAYS",
+            "score": 60,
+            "entry": 20.69,
+            "stop_loss": 21.22,
+            "target_1": 20.16,
+            "target_2": 19.63,
+            "atr": 0.35,
+            "resistance": 21.9,
+            "support": 20.46,
+            "ema20": 20.71,
+            "ema50": 20.99,
+            "rsi": 46.97,
+            "volume_ratio": 1.78,
+            "trend": "BEARISH",
             "filters": {
                 "data_anomaly": "PASSED",
                 "false_breakout": "PASSED",
@@ -43,7 +43,7 @@
             "market": "F&O",
             "symbol": "360ONE-EQ",
             "timeframe": "FIFTEEN_MINUTE",
-            "error": "Market data is empty"
+            "error": "Insufficient candle history"
         },
         {
             "market": "F&O",
@@ -54,25 +54,19 @@
         {
             "market": "F&O",
             "symbol": "ABCAPITAL-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "error": "Market data is empty"
+            "timeframe": "FIFTEEN_MINUTE",
+            "error": "Insufficient candle history"
         },
         {
             "market": "F&O",
-            "symbol": "ABCAPITAL-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
+            "symbol": "ACUTAAS-EQ",
+            "timeframe": "FIVE_MINUTE",
             "error": "Market data is empty"
         },
         {
             "market": "F&O",
             "symbol": "ACUTAAS-EQ",
             "timeframe": "FIFTEEN_MINUTE",
-            "error": "Insufficient candle history"
-        },
-        {
-            "market": "F&O",
-            "symbol": "ADANIENSOL-EQ",
-            "timeframe": "FIVE_MINUTE",
             "error": "Market data is empty"
         },
         {
@@ -82,5 +76,5 @@
             "error": "Market data is empty"
         }
     ],
-    "saved_at": "2026-12-28T04:46:43.825771+00:00"
+    "saved_at": "2026-12-28T05:02:41.727664+00:00"
 }

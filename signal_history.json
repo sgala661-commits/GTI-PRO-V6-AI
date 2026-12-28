@@ -1461,5 +1461,16 @@
         "stop_loss": 294.8,
         "target_1": 271.2,
         "target_2": 259.4
+    },
+    {
+        "scan_time": "2026-12-28T10:32:09.469999+05:30",
+        "symbol": "NOVAAGRI-EQ",
+        "timeframe": "ONE_HOUR",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 20.69,
+        "stop_loss": 21.22,
+        "target_1": 20.16,
+        "target_2": 19.63
     }
 ]
