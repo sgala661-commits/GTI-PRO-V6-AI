@@ -1494,5 +1494,27 @@
         "stop_loss": 405.85,
         "target_1": 408.55,
         "target_2": 409.9
+    },
+    {
+        "scan_time": "2026-12-28T12:59:09.199135+05:30",
+        "symbol": "POEL-EQ",
+        "timeframe": "ONE_HOUR",
+        "signal": "STRONG BUY",
+        "score": 100,
+        "entry": 119.99,
+        "stop_loss": 115.54,
+        "target_1": 124.44,
+        "target_2": 128.88
+    },
+    {
+        "scan_time": "2026-12-28T12:59:09.199135+05:30",
+        "symbol": "POCL-EQ",
+        "timeframe": "ONE_HOUR",
+        "signal": "MODERATE BUY",
+        "score": 70,
+        "entry": 357.55,
+        "stop_loss": 349.64,
+        "target_1": 365.46,
+        "target_2": 373.37
     }
 ]
