@@ -1659,5 +1659,27 @@
         "stop_loss": 15.84,
         "target_1": 15.58,
         "target_2": 15.45
+    },
+    {
+        "scan_time": "2026-12-29T14:43:10.315224+05:30",
+        "symbol": "EBANK10-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 18.91,
+        "stop_loss": 19.06,
+        "target_1": 18.76,
+        "target_2": 18.61
+    },
+    {
+        "scan_time": "2026-12-29T14:43:10.315224+05:30",
+        "symbol": "EBBETF0433-EQ",
+        "timeframe": "ONE_HOUR",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 1304.0,
+        "stop_loss": 1300.1,
+        "target_1": 1307.9,
+        "target_2": 1311.81
     }
 ]
