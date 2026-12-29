@@ -1,55 +1,28 @@
 {
-    "scan_time": "2026-12-29T15:39:03.885855+05:30",
+    "scan_time": "2026-12-29T16:13:59.470149+05:30",
     "stocks_scanned": 5,
     "cash_stocks_available": 2843,
     "cash_stocks_scanned": 5,
     "signals": [
         {
-            "symbol": "ENGINERSIN-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
+            "symbol": "EVIETF-EQ",
+            "timeframe": "FIVE_MINUTE",
             "market": "NSE CASH",
             "setup": "BREAKDOWN",
-            "signal": "MODERATE SELL",
+            "signal": "STRONG SELL",
             "direction": "SELL",
-            "score": 75,
-            "entry": 339.4,
-            "stop_loss": 342.43,
-            "target_1": 336.37,
-            "target_2": 333.34,
-            "atr": 2.02,
-            "resistance": 345.4,
-            "support": 341.85,
-            "ema20": 342.39,
-            "ema50": 340.18,
-            "rsi": 40.39,
-            "volume_ratio": 3.16,
-            "trend": "SIDEWAYS",
-            "filters": {
-                "data_anomaly": "PASSED",
-                "false_breakout": "PASSED",
-                "volume_confirmation": "PASSED"
-            },
-            "paper_trading": true
-        },
-        {
-            "symbol": "ENERGYDEV-EQ",
-            "timeframe": "ONE_HOUR",
-            "market": "NSE CASH",
-            "setup": "EARLY BREAKDOWN",
-            "signal": "WATCHLIST",
-            "direction": "SELL",
-            "score": 60,
-            "entry": 12.08,
-            "stop_loss": 12.4,
-            "target_1": 11.76,
-            "target_2": 11.44,
-            "atr": 0.21,
-            "resistance": 12.8,
-            "support": 12.0,
-            "ema20": 12.22,
-            "ema50": 12.4,
-            "rsi": 43.21,
-            "volume_ratio": 2.33,
+            "score": 100,
+            "entry": 31.91,
+            "stop_loss": 31.99,
+            "target_1": 31.83,
+            "target_2": 31.74,
+            "atr": 0.06,
+            "resistance": 32.1,
+            "support": 31.95,
+            "ema20": 32.03,
+            "ema50": 32.1,
+            "rsi": 31.46,
+            "volume_ratio": 1.63,
             "trend": "BEARISH",
             "filters": {
                 "data_anomaly": "PASSED",
@@ -59,12 +32,120 @@
             "paper_trading": true
         },
         {
-            "symbol": "ADANIENSOL-EQ",
+            "symbol": "EVEREADY-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "market": "NSE CASH",
+            "setup": "EARLY BREAKDOWN",
+            "signal": "WATCHLIST",
+            "direction": "SELL",
+            "score": 60,
+            "entry": 300.1,
+            "stop_loss": 300.79,
+            "target_1": 299.41,
+            "target_2": 298.72,
+            "atr": 0.46,
+            "resistance": 301.0,
+            "support": 300.05,
+            "ema20": 300.32,
+            "ema50": 300.65,
+            "rsi": 44.2,
+            "volume_ratio": 2.66,
+            "trend": "BEARISH",
+            "filters": {
+                "data_anomaly": "PASSED",
+                "false_breakout": "PASSED",
+                "volume_confirmation": "PASSED"
+            },
+            "paper_trading": true
+        },
+        {
+            "symbol": "EVEREADY-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "market": "NSE CASH",
+            "setup": "EARLY BREAKDOWN",
+            "signal": "WATCHLIST",
+            "direction": "SELL",
+            "score": 60,
+            "entry": 300.1,
+            "stop_loss": 301.3,
+            "target_1": 298.9,
+            "target_2": 297.7,
+            "atr": 0.8,
+            "resistance": 302.2,
+            "support": 300.0,
+            "ema20": 300.72,
+            "ema50": 301.71,
+            "rsi": 40.89,
+            "volume_ratio": 2.18,
+            "trend": "BEARISH",
+            "filters": {
+                "data_anomaly": "PASSED",
+                "false_breakout": "PASSED",
+                "volume_confirmation": "PASSED"
+            },
+            "paper_trading": true
+        },
+        {
+            "symbol": "EVERESTIND-EQ",
+            "timeframe": "ONE_HOUR",
+            "market": "NSE CASH",
+            "setup": "EARLY BREAKDOWN",
+            "signal": "WATCHLIST",
+            "direction": "SELL",
+            "score": 60,
+            "entry": 328.05,
+            "stop_loss": 337.31,
+            "target_1": 318.79,
+            "target_2": 309.54,
+            "atr": 6.17,
+            "resistance": 342.0,
+            "support": 325.0,
+            "ema20": 331.43,
+            "ema50": 340.49,
+            "rsi": 41.71,
+            "volume_ratio": 4.0,
+            "trend": "BEARISH",
+            "filters": {
+                "data_anomaly": "PASSED",
+                "false_breakout": "PASSED",
+                "volume_confirmation": "PASSED"
+            },
+            "paper_trading": true
+        },
+        {
+            "symbol": "EVONILE-EQ",
+            "timeframe": "ONE_HOUR",
+            "market": "NSE CASH",
+            "setup": "EARLY BREAKOUT",
+            "signal": "WATCHLIST",
+            "direction": "BUY",
+            "score": 60,
+            "entry": 1524.6,
+            "stop_loss": 1498.48,
+            "target_1": 1550.72,
+            "target_2": 1576.85,
+            "atr": 17.42,
+            "resistance": 1535.0,
+            "support": 1446.5,
+            "ema20": 1500.22,
+            "ema50": 1475.05,
+            "rsi": 67.63,
+            "volume_ratio": 2.01,
+            "trend": "BULLISH",
+            "filters": {
+                "data_anomaly": "PASSED",
+                "false_breakout": "PASSED",
+                "volume_confirmation": "PASSED"
+            },
+            "paper_trading": true
+        },
+        {
+            "symbol": "ABB-EQ",
             "timeframe": "FIVE_MINUTE",
             "signal": "NO TRADE",
-            "score": 45,
+            "score": 50,
             "reasons": [
-                "Bullish Break of Structure",
+                "Bullish EMA alignment",
                 "Positive RSI momentum",
                 "Price above VWAP",
                 "High volume confirmation"
@@ -72,8 +153,8 @@
             "market": "F&O",
             "filter_status": "PASSED",
             "futures_analysis": {
-                "spot_price": 1258.5,
-                "futures_price": 1258.5,
+                "spot_price": 7633.0,
+                "futures_price": 7633.0,
                 "premium": 0.0,
                 "premium_percent": 0.0,
                 "oi_signal": "UNAVAILABLE",
@@ -142,14 +223,8 @@
         {
             "market": "F&O",
             "symbol": "ABB-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "error": "Market data is empty"
-        },
-        {
-            "market": "F&O",
-            "symbol": "ABB-EQ",
             "timeframe": "FIFTEEN_MINUTE",
-            "error": "Market data is empty"
+            "error": "Insufficient candle history"
         },
         {
             "market": "F&O",
@@ -166,9 +241,15 @@
         {
             "market": "F&O",
             "symbol": "ADANIENSOL-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
+            "timeframe": "FIVE_MINUTE",
             "error": "Market data is empty"
+        },
+        {
+            "market": "F&O",
+            "symbol": "ADANIENSOL-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "error": "Insufficient candle history"
         }
     ],
-    "saved_at": "2026-12-29T10:09:39.884955+00:00"
+    "saved_at": "2026-12-29T10:44:34.933557+00:00"
 }
