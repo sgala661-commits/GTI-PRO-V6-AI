@@ -1681,5 +1681,27 @@
         "stop_loss": 1300.1,
         "target_1": 1307.9,
         "target_2": 1311.81
+    },
+    {
+        "scan_time": "2026-12-29T15:39:03.885855+05:30",
+        "symbol": "ENGINERSIN-EQ",
+        "timeframe": "FIFTEEN_MINUTE",
+        "signal": "MODERATE SELL",
+        "score": 75,
+        "entry": 339.4,
+        "stop_loss": 342.43,
+        "target_1": 336.37,
+        "target_2": 333.34
+    },
+    {
+        "scan_time": "2026-12-29T15:39:03.885855+05:30",
+        "symbol": "ENERGYDEV-EQ",
+        "timeframe": "ONE_HOUR",
+        "signal": "WATCHLIST",
+        "score": 60,
+        "entry": 12.08,
+        "stop_loss": 12.4,
+        "target_1": 11.76,
+        "target_2": 11.44
     }
 ]
