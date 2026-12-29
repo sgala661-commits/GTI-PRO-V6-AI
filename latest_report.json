@@ -1,78 +1,28 @@
 {
-    "scan_time": "2026-12-28T16:16:00.049206+05:30",
+    "scan_time": "2026-12-29T11:06:01.566935+05:30",
     "stocks_scanned": 5,
     "cash_stocks_available": 2843,
     "cash_stocks_scanned": 5,
     "signals": [
         {
-            "symbol": "ABB-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "signal": "NO TRADE",
-            "score": 60,
-            "reasons": [
-                "Bullish EMA alignment",
-                "Bullish Break of Structure",
-                "Price above VWAP",
-                "High volume confirmation"
-            ],
-            "market": "F&O",
-            "filter_status": "PASSED",
-            "futures_analysis": {
-                "spot_price": 7550.0,
-                "futures_price": 7550.0,
-                "premium": 0.0,
-                "premium_percent": 0.0,
-                "oi_signal": "UNAVAILABLE",
-                "volume_confirmation": "UNAVAILABLE",
-                "interpretation": "INSUFFICIENT DATA"
-            }
-        },
-        {
-            "symbol": "SAIL-EQ",
+            "symbol": "CARRARO-EQ",
             "timeframe": "ONE_HOUR",
-            "market": "NSE CASH",
-            "setup": "EARLY BREAKDOWN",
-            "signal": "WATCHLIST",
-            "direction": "SELL",
-            "score": 60,
-            "entry": 149.8,
-            "stop_loss": 151.97,
-            "target_1": 147.63,
-            "target_2": 145.45,
-            "atr": 1.45,
-            "resistance": 155.46,
-            "support": 148.0,
-            "ema20": 151.37,
-            "ema50": 153.07,
-            "rsi": 39.82,
-            "volume_ratio": 1.31,
-            "trend": "BEARISH",
-            "filters": {
-                "data_anomaly": "PASSED",
-                "false_breakout": "PASSED",
-                "volume_confirmation": "PASSED"
-            },
-            "paper_trading": true
-        },
-        {
-            "symbol": "SAILIFE-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
             "market": "NSE CASH",
             "setup": "EARLY BREAKOUT",
             "signal": "WATCHLIST",
             "direction": "BUY",
             "score": 60,
-            "entry": 2219.9,
-            "stop_loss": 2199.7,
-            "target_1": 2240.1,
-            "target_2": 2260.31,
-            "atr": 13.47,
-            "resistance": 2238.8,
-            "support": 2192.0,
-            "ema20": 2211.65,
-            "ema50": 2209.69,
-            "rsi": 54.96,
-            "volume_ratio": 7.85,
+            "entry": 648.0,
+            "stop_loss": 632.89,
+            "target_1": 663.11,
+            "target_2": 678.23,
+            "atr": 10.08,
+            "resistance": 656.65,
+            "support": 610.15,
+            "ema20": 637.64,
+            "ema50": 626.4,
+            "rsi": 61.92,
+            "volume_ratio": 1.61,
             "trend": "BULLISH",
             "filters": {
                 "data_anomaly": "PASSED",
@@ -82,89 +32,51 @@
             "paper_trading": true
         },
         {
-            "symbol": "SAKAR-EQ",
+            "symbol": "CARTRADE-EQ",
             "timeframe": "FIVE_MINUTE",
             "market": "NSE CASH",
-            "setup": "EARLY BREAKDOWN",
+            "setup": "EARLY BREAKOUT",
             "signal": "WATCHLIST",
-            "direction": "SELL",
+            "direction": "BUY",
             "score": 60,
-            "entry": 981.0,
-            "stop_loss": 985.5,
-            "target_1": 976.5,
-            "target_2": 972.01,
-            "atr": 3.0,
-            "resistance": 991.4,
-            "support": 977.0,
-            "ema20": 983.34,
-            "ema50": 984.62,
-            "rsi": 41.77,
-            "volume_ratio": 1.99,
-            "trend": "BEARISH",
+            "entry": 2338.2,
+            "stop_loss": 2318.0,
+            "target_1": 2358.4,
+            "target_2": 2378.6,
+            "atr": 13.47,
+            "resistance": 2371.9,
+            "support": 2290.1,
+            "ema20": 2334.36,
+            "ema50": 2321.4,
+            "rsi": 55.1,
+            "volume_ratio": 1.25,
+            "trend": "BULLISH",
             "filters": {
                 "data_anomaly": "PASSED",
                 "false_breakout": "PASSED",
                 "volume_confirmation": "PASSED"
             },
             "paper_trading": true
-        },
-        {
-            "symbol": "SAKHTISUG-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
-            "market": "NSE CASH",
-            "setup": "EARLY BREAKDOWN",
-            "signal": "WATCHLIST",
-            "direction": "SELL",
-            "score": 60,
-            "entry": 19.17,
-            "stop_loss": 19.32,
-            "target_1": 19.02,
-            "target_2": 18.87,
-            "atr": 0.1,
-            "resistance": 19.37,
-            "support": 19.08,
-            "ema20": 19.23,
-            "ema50": 19.32,
-            "rsi": 45.24,
-            "volume_ratio": 4.17,
-            "trend": "BEARISH",
-            "filters": {
-                "data_anomaly": "PASSED",
-                "false_breakout": "PASSED",
-                "volume_confirmation": "PASSED"
-            },
-            "paper_trading": true
-        },
-        {
-            "symbol": "360ONE-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "signal": "NO TRADE",
-            "score": 50,
-            "reasons": [
-                "Bullish EMA alignment",
-                "Positive RSI momentum",
-                "Price above VWAP",
-                "High volume confirmation"
-            ],
-            "market": "F&O",
-            "filter_status": "PASSED",
-            "futures_analysis": {
-                "spot_price": 1270.0,
-                "futures_price": 1270.0,
-                "premium": 0.0,
-                "premium_percent": 0.0,
-                "oi_signal": "UNAVAILABLE",
-                "volume_confirmation": "UNAVAILABLE",
-                "interpretation": "INSUFFICIENT DATA"
-            }
         }
     ],
     "errors": [
         {
             "market": "F&O",
             "symbol": "360ONE-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "market": "F&O",
+            "symbol": "360ONE-EQ",
             "timeframe": "FIFTEEN_MINUTE",
             "error": "Insufficient candle history"
+        },
+        {
+            "market": "F&O",
+            "symbol": "ABB-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "error": "Market data is empty"
         },
         {
             "market": "F&O",
@@ -194,7 +106,7 @@
             "market": "F&O",
             "symbol": "ACUTAAS-EQ",
             "timeframe": "FIFTEEN_MINUTE",
-            "error": "Market data is empty"
+            "error": "Insufficient candle history"
         },
         {
             "market": "F&O",
@@ -206,8 +118,8 @@
             "market": "F&O",
             "symbol": "ADANIENSOL-EQ",
             "timeframe": "FIFTEEN_MINUTE",
-            "error": "Insufficient candle history"
+            "error": "Market data is empty"
         }
     ],
-    "saved_at": "2026-12-28T10:46:34.475727+00:00"
+    "saved_at": "2026-12-29T05:36:33.898847+00:00"
 }
