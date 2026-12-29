@@ -1,24 +1,103 @@
 {
-    "scan_time": "2026-12-29T11:16:55.720550+05:30",
+    "scan_time": "2026-12-29T12:28:06.995200+05:30",
     "stocks_scanned": 5,
     "cash_stocks_available": 2843,
     "cash_stocks_scanned": 5,
     "signals": [
         {
+            "symbol": "CORDSCABLE-EQ",
+            "timeframe": "ONE_DAY",
+            "market": "NSE CASH",
+            "setup": "BREAKOUT",
+            "signal": "MODERATE BUY",
+            "direction": "BUY",
+            "score": 75,
+            "entry": 300.3,
+            "stop_loss": 280.91,
+            "target_1": 319.69,
+            "target_2": 339.08,
+            "atr": 12.93,
+            "resistance": 300.0,
+            "support": 261.9,
+            "ema20": 279.92,
+            "ema50": 284.91,
+            "rsi": 62.16,
+            "volume_ratio": 7.68,
+            "trend": "SIDEWAYS",
+            "filters": {
+                "data_anomaly": "PASSED",
+                "false_breakout": "PASSED",
+                "volume_confirmation": "PASSED"
+            },
+            "paper_trading": true
+        },
+        {
+            "symbol": "CONTROLPR-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "market": "NSE CASH",
+            "setup": "EARLY BREAKDOWN",
+            "signal": "WATCHLIST",
+            "direction": "SELL",
+            "score": 60,
+            "entry": 608.6,
+            "stop_loss": 614.5,
+            "target_1": 602.7,
+            "target_2": 596.81,
+            "atr": 3.93,
+            "resistance": 618.9,
+            "support": 601.6,
+            "ema20": 611.39,
+            "ema50": 614.41,
+            "rsi": 39.33,
+            "volume_ratio": 2.42,
+            "trend": "BEARISH",
+            "filters": {
+                "data_anomaly": "PASSED",
+                "false_breakout": "PASSED",
+                "volume_confirmation": "PASSED"
+            },
+            "paper_trading": true
+        },
+        {
             "symbol": "360ONE-EQ",
             "timeframe": "FIVE_MINUTE",
             "signal": "NO TRADE",
-            "score": 45,
+            "score": 20,
             "reasons": [
-                "Bullish EMA alignment",
-                "Positive RSI momentum",
-                "Price above VWAP"
+                "Bearish Break of Structure",
+                "Negative RSI momentum",
+                "Price above VWAP",
+                "Fewer than 3 independent confirmations"
             ],
             "market": "F&O",
             "filter_status": "PASSED",
             "futures_analysis": {
-                "spot_price": 1277.7,
-                "futures_price": 1277.7,
+                "spot_price": 1273.4,
+                "futures_price": 1273.4,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
+        },
+        {
+            "symbol": "ABCAPITAL-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "signal": "NO TRADE",
+            "score": 5,
+            "reasons": [
+                "Bearish EMA alignment",
+                "Sell-side liquidity sweep",
+                "Negative RSI momentum",
+                "Price above VWAP",
+                "Fewer than 3 independent confirmations"
+            ],
+            "market": "F&O",
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 404.3,
+                "futures_price": 404.3,
                 "premium": 0.0,
                 "premium_percent": 0.0,
                 "oi_signal": "UNAVAILABLE",
@@ -50,12 +129,24 @@
             "market": "F&O",
             "symbol": "ABCAPITAL-EQ",
             "timeframe": "FIFTEEN_MINUTE",
+            "error": "Insufficient candle history"
+        },
+        {
+            "market": "F&O",
+            "symbol": "ACUTAAS-EQ",
+            "timeframe": "FIVE_MINUTE",
             "error": "Market data is empty"
         },
         {
             "market": "F&O",
             "symbol": "ACUTAAS-EQ",
             "timeframe": "FIFTEEN_MINUTE",
+            "error": "Insufficient candle history"
+        },
+        {
+            "market": "F&O",
+            "symbol": "ADANIENSOL-EQ",
+            "timeframe": "FIVE_MINUTE",
             "error": "Market data is empty"
         },
         {
@@ -65,5 +156,5 @@
             "error": "Market data is empty"
         }
     ],
-    "saved_at": "2026-12-29T05:47:32.663109+00:00"
+    "saved_at": "2026-12-29T06:58:45.931711+00:00"
 }
