@@ -1,9 +1,37 @@
 {
-    "scan_time": "2026-12-30T10:05:19.470738+05:30",
+    "scan_time": "2026-12-30T10:22:19.822183+05:30",
     "stocks_scanned": 5,
     "cash_stocks_available": 2846,
     "cash_stocks_scanned": 5,
-    "signals": [],
+    "signals": [
+        {
+            "symbol": "CEMNTGROWW-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "market": "NSE CASH",
+            "setup": "EARLY BREAKOUT",
+            "signal": "WATCHLIST",
+            "direction": "BUY",
+            "score": 60,
+            "entry": 13.41,
+            "stop_loss": 13.33,
+            "target_1": 13.49,
+            "target_2": 13.57,
+            "atr": 0.05,
+            "resistance": 13.49,
+            "support": 13.23,
+            "ema20": 13.33,
+            "ema50": 13.3,
+            "rsi": 60.27,
+            "volume_ratio": 2.0,
+            "trend": "BULLISH",
+            "filters": {
+                "data_anomaly": "PASSED",
+                "false_breakout": "PASSED",
+                "volume_confirmation": "PASSED"
+            },
+            "paper_trading": true
+        }
+    ],
     "errors": [
         {
             "market": "F&O",
@@ -32,25 +60,19 @@
         {
             "market": "F&O",
             "symbol": "ABCAPITAL-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "error": "Market data is empty"
-        },
-        {
-            "market": "F&O",
-            "symbol": "ABCAPITAL-EQ",
             "timeframe": "FIFTEEN_MINUTE",
             "error": "Market data is empty"
         },
         {
             "market": "F&O",
             "symbol": "ACUTAAS-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "error": "Market data is empty"
+            "timeframe": "FIFTEEN_MINUTE",
+            "error": "Insufficient candle history"
         },
         {
             "market": "F&O",
-            "symbol": "ACUTAAS-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
+            "symbol": "ADANIENSOL-EQ",
+            "timeframe": "FIVE_MINUTE",
             "error": "Market data is empty"
         },
         {
@@ -60,5 +82,5 @@
             "error": "Market data is empty"
         }
     ],
-    "saved_at": "2026-12-30T04:35:52.548339+00:00"
+    "saved_at": "2026-12-30T04:52:52.220759+00:00"
 }
