@@ -1,75 +1,57 @@
 {
-    "scan_time": "2026-12-30T13:22:13.904971+05:30",
+    "scan_time": "2026-12-30T14:16:42.074443+05:30",
     "stocks_scanned": 5,
     "cash_stocks_available": 2846,
     "cash_stocks_scanned": 5,
     "signals": [
         {
-            "symbol": "DPWIRES-EQ",
-            "timeframe": "ONE_HOUR",
-            "market": "NSE CASH",
-            "setup": "BREAKDOWN",
-            "signal": "STRONG SELL",
+            "symbol": "ADANIENSOL-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "signal": "MODERATE SELL",
             "direction": "SELL",
-            "score": 100,
-            "entry": 169.95,
-            "stop_loss": 174.77,
-            "target_1": 165.13,
-            "target_2": 160.3,
-            "atr": 3.22,
-            "resistance": 184.99,
-            "support": 176.0,
-            "ema20": 178.43,
-            "ema50": 180.12,
-            "rsi": 30.25,
-            "volume_ratio": 10.12,
+            "score": 65,
+            "entry": 1214.7,
+            "stop_loss": 1219.83,
+            "target_1": 1209.57,
+            "target_2": 1204.44,
+            "target_3": 1199.31,
+            "quantity": 194,
+            "risk_amount": 1000.0,
+            "reward_risk": 2.0,
             "trend": "BEARISH",
-            "filters": {
-                "data_anomaly": "PASSED",
-                "false_breakout": "PASSED",
-                "volume_confirmation": "PASSED"
-            },
-            "paper_trading": true
-        },
-        {
-            "symbol": "DPWIRES-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
-            "market": "NSE CASH",
-            "setup": "EARLY BREAKDOWN",
-            "signal": "WATCHLIST",
-            "direction": "SELL",
-            "score": 60,
-            "entry": 169.95,
-            "stop_loss": 173.39,
-            "target_1": 166.51,
-            "target_2": 163.06,
-            "atr": 2.3,
-            "resistance": 183.9,
-            "support": 167.5,
-            "ema20": 175.9,
-            "ema50": 178.17,
-            "rsi": 30.77,
-            "volume_ratio": 12.41,
-            "trend": "BEARISH",
-            "filters": {
-                "data_anomaly": "PASSED",
-                "false_breakout": "PASSED",
-                "volume_confirmation": "PASSED"
-            },
-            "paper_trading": true
+            "bos": "BEARISH",
+            "choch": "NONE",
+            "liquidity_sweep": "NONE",
+            "reasons": [
+                "Bearish EMA alignment",
+                "Bearish Break of Structure",
+                "Negative RSI momentum",
+                "Price below VWAP"
+            ],
+            "market": "F&O",
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 1214.7,
+                "futures_price": 1214.7,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
         }
     ],
     "errors": [
         {
             "market": "F&O",
             "symbol": "360ONE-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
+            "timeframe": "FIVE_MINUTE",
             "error": "Market data is empty"
         },
         {
             "market": "F&O",
             "symbol": "ABB-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
+            "timeframe": "FIVE_MINUTE",
             "error": "Market data is empty"
         },
         {
@@ -81,15 +63,9 @@
         {
             "market": "F&O",
             "symbol": "ADANIENSOL-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "error": "Market data is empty"
-        },
-        {
-            "market": "F&O",
-            "symbol": "ADANIENSOL-EQ",
             "timeframe": "FIFTEEN_MINUTE",
             "error": "Market data is empty"
         }
     ],
-    "saved_at": "2026-12-30T07:52:48.673972+00:00"
+    "saved_at": "2026-12-30T08:47:16.046949+00:00"
 }

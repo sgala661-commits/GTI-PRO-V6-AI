@@ -1824,5 +1824,16 @@
         "stop_loss": 173.39,
         "target_1": 166.51,
         "target_2": 163.06
+    },
+    {
+        "scan_time": "2026-12-30T14:16:42.074443+05:30",
+        "symbol": "ADANIENSOL-EQ",
+        "timeframe": "FIVE_MINUTE",
+        "signal": "MODERATE SELL",
+        "score": 65,
+        "entry": 1214.7,
+        "stop_loss": 1219.83,
+        "target_1": 1209.57,
+        "target_2": 1204.44
     }
 ]
