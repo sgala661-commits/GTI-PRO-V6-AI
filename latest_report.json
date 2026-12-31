@@ -1,38 +1,54 @@
 {
-    "scan_time": "2026-12-31T12:11:23.101964+05:30",
+    "scan_time": "2026-12-31T13:25:54.693007+05:30",
     "stocks_scanned": 5,
     "cash_stocks_available": 2845,
     "cash_stocks_scanned": 5,
     "signals": [
         {
-            "symbol": "ACUTAAS-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "signal": "NO TRADE",
-            "score": 25,
-            "reasons": [
-                "Bearish EMA alignment",
-                "Positive RSI momentum",
-                "Price below VWAP",
-                "Fewer than 3 independent confirmations"
-            ],
-            "market": "F&O",
-            "filter_status": "PASSED",
-            "futures_analysis": {
-                "spot_price": 4187.2,
-                "futures_price": 4187.2,
-                "premium": 0.0,
-                "premium_percent": 0.0,
-                "oi_signal": "UNAVAILABLE",
-                "volume_confirmation": "UNAVAILABLE",
-                "interpretation": "INSUFFICIENT DATA"
-            }
+            "symbol": "DIFFNKG-EQ",
+            "timeframe": "ONE_DAY",
+            "market": "NSE CASH",
+            "setup": "BREAKDOWN",
+            "signal": "MODERATE SELL",
+            "direction": "SELL",
+            "score": 75,
+            "entry": 413.5,
+            "stop_loss": 450.59,
+            "target_1": 376.41,
+            "target_2": 339.33,
+            "atr": 24.72,
+            "resistance": 508.0,
+            "support": 429.1,
+            "ema20": 460.88,
+            "ema50": 446.74,
+            "rsi": 37.48,
+            "volume_ratio": 2.56,
+            "trend": "SIDEWAYS",
+            "filters": {
+                "data_anomaly": "PASSED",
+                "false_breakout": "PASSED",
+                "volume_confirmation": "PASSED"
+            },
+            "paper_trading": true
         }
     ],
     "errors": [
         {
             "market": "F&O",
             "symbol": "360ONE-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "market": "F&O",
+            "symbol": "360ONE-EQ",
             "timeframe": "FIFTEEN_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "market": "F&O",
+            "symbol": "ABB-EQ",
+            "timeframe": "FIVE_MINUTE",
             "error": "Market data is empty"
         },
         {
@@ -43,20 +59,8 @@
         },
         {
             "market": "F&O",
-            "symbol": "ABCAPITAL-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "error": "Market data is empty"
-        },
-        {
-            "market": "F&O",
-            "symbol": "ABCAPITAL-EQ",
+            "symbol": "ACUTAAS-EQ",
             "timeframe": "FIFTEEN_MINUTE",
-            "error": "Market data is empty"
-        },
-        {
-            "market": "F&O",
-            "symbol": "ADANIENSOL-EQ",
-            "timeframe": "FIVE_MINUTE",
             "error": "Market data is empty"
         },
         {
@@ -66,5 +70,5 @@
             "error": "Market data is empty"
         }
     ],
-    "saved_at": "2026-12-31T06:41:57.566242+00:00"
+    "saved_at": "2026-12-31T07:56:35.354620+00:00"
 }
