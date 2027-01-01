@@ -1,25 +1,84 @@
 {
-    "scan_time": "2027-01-01T11:23:34.938122+05:30",
+    "scan_time": "2027-01-01T12:28:07.607422+05:30",
     "stocks_scanned": 5,
     "cash_stocks_available": 2846,
     "cash_stocks_scanned": 5,
     "signals": [
         {
-            "symbol": "ACUTAAS-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "signal": "NO TRADE",
-            "score": 25,
+            "symbol": "ABCAPITAL-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "signal": "MODERATE BUY",
+            "direction": "BUY",
+            "score": 65,
+            "entry": 411.15,
+            "stop_loss": 408.63,
+            "target_1": 413.67,
+            "target_2": 416.19,
+            "target_3": 418.71,
+            "quantity": 396,
+            "risk_amount": 1000.0,
+            "reward_risk": 2.0,
+            "trend": "BULLISH",
+            "bos": "BULLISH",
+            "choch": "NONE",
+            "liquidity_sweep": "NONE",
             "reasons": [
                 "Bullish EMA alignment",
+                "Bullish Break of Structure",
                 "Positive RSI momentum",
-                "Price below VWAP",
-                "Fewer than 3 independent confirmations"
+                "Price above VWAP"
             ],
             "market": "F&O",
             "filter_status": "PASSED",
             "futures_analysis": {
-                "spot_price": 4316.1,
-                "futures_price": 4316.1,
+                "spot_price": 411.15,
+                "futures_price": 411.15,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
+        },
+        {
+            "symbol": "ADANIENSOL-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "signal": "NO TRADE",
+            "score": 50,
+            "reasons": [
+                "Bullish EMA alignment",
+                "Bullish Break of Structure",
+                "Positive RSI momentum",
+                "Price below VWAP",
+                "High volume confirmation"
+            ],
+            "market": "F&O",
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 1231.9,
+                "futures_price": 1231.9,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
+        },
+        {
+            "symbol": "ABCAPITAL-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "signal": "NO TRADE",
+            "score": 45,
+            "reasons": [
+                "Bullish EMA alignment",
+                "Positive RSI momentum",
+                "Price above VWAP"
+            ],
+            "market": "F&O",
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 411.15,
+                "futures_price": 411.15,
                 "premium": 0.0,
                 "premium_percent": 0.0,
                 "oi_signal": "UNAVAILABLE",
@@ -46,37 +105,7 @@
             "symbol": "ABB-EQ",
             "timeframe": "FIVE_MINUTE",
             "error": "Market data is empty"
-        },
-        {
-            "market": "F&O",
-            "symbol": "ABB-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
-            "error": "Market data is empty"
-        },
-        {
-            "market": "F&O",
-            "symbol": "ABCAPITAL-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
-            "error": "Market data is empty"
-        },
-        {
-            "market": "F&O",
-            "symbol": "ACUTAAS-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
-            "error": "Market data is empty"
-        },
-        {
-            "market": "F&O",
-            "symbol": "ADANIENSOL-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "error": "Market data is empty"
-        },
-        {
-            "market": "F&O",
-            "symbol": "ADANIENSOL-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
-            "error": "Market data is empty"
         }
     ],
-    "saved_at": "2027-01-01T05:54:08.145391+00:00"
+    "saved_at": "2027-01-01T06:58:41.199620+00:00"
 }
