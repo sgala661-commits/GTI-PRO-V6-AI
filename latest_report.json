@@ -1,9 +1,60 @@
 {
-    "scan_time": "2027-01-01T13:43:03.956361+05:30",
+    "scan_time": "2027-01-01T14:37:03.141874+05:30",
     "stocks_scanned": 5,
     "cash_stocks_available": 2846,
     "cash_stocks_scanned": 5,
-    "signals": [],
+    "signals": [
+        {
+            "symbol": "ETERNAL-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "market": "NSE CASH",
+            "setup": "EARLY BREAKOUT",
+            "signal": "WATCHLIST",
+            "direction": "BUY",
+            "score": 60,
+            "entry": 418.0,
+            "stop_loss": 415.78,
+            "target_1": 420.22,
+            "target_2": 422.45,
+            "atr": 1.48,
+            "resistance": 419.5,
+            "support": 413.55,
+            "ema20": 416.48,
+            "ema50": 414.67,
+            "rsi": 61.15,
+            "volume_ratio": 1.47,
+            "trend": "BULLISH",
+            "filters": {
+                "data_anomaly": "PASSED",
+                "false_breakout": "PASSED",
+                "volume_confirmation": "PASSED"
+            },
+            "paper_trading": true
+        },
+        {
+            "symbol": "ACUTAAS-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "signal": "NO TRADE",
+            "score": 25,
+            "reasons": [
+                "Bullish EMA alignment",
+                "Positive RSI momentum",
+                "Price below VWAP",
+                "Fewer than 3 independent confirmations"
+            ],
+            "market": "F&O",
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 4315.1,
+                "futures_price": 4315.1,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
+        }
+    ],
     "errors": [
         {
             "market": "F&O",
@@ -40,7 +91,13 @@
             "symbol": "ABCAPITAL-EQ",
             "timeframe": "FIFTEEN_MINUTE",
             "error": "Market data is empty"
+        },
+        {
+            "market": "F&O",
+            "symbol": "ADANIENSOL-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "error": "Market data is empty"
         }
     ],
-    "saved_at": "2027-01-01T08:13:39.196959+00:00"
+    "saved_at": "2027-01-01T09:07:39.300535+00:00"
 }
