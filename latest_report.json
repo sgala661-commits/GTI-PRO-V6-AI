@@ -1,16 +1,16 @@
 {
-    "scan_time": "2027-01-01T10:25:34.576032+05:30",
+    "scan_time": "2027-01-01T11:23:34.938122+05:30",
     "stocks_scanned": 5,
     "cash_stocks_available": 2846,
     "cash_stocks_scanned": 5,
     "signals": [
         {
             "symbol": "ACUTAAS-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
+            "timeframe": "FIVE_MINUTE",
             "signal": "NO TRADE",
-            "score": 20,
+            "score": 25,
             "reasons": [
-                "Bullish Break of Structure",
+                "Bullish EMA alignment",
                 "Positive RSI momentum",
                 "Price below VWAP",
                 "Fewer than 3 independent confirmations"
@@ -18,8 +18,8 @@
             "market": "F&O",
             "filter_status": "PASSED",
             "futures_analysis": {
-                "spot_price": 4300.4,
-                "futures_price": 4300.4,
+                "spot_price": 4316.1,
+                "futures_price": 4316.1,
                 "premium": 0.0,
                 "premium_percent": 0.0,
                 "oi_signal": "UNAVAILABLE",
@@ -56,18 +56,18 @@
         {
             "market": "F&O",
             "symbol": "ABCAPITAL-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "error": "Market data is empty"
-        },
-        {
-            "market": "F&O",
-            "symbol": "ABCAPITAL-EQ",
             "timeframe": "FIFTEEN_MINUTE",
             "error": "Market data is empty"
         },
         {
             "market": "F&O",
             "symbol": "ACUTAAS-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "market": "F&O",
+            "symbol": "ADANIENSOL-EQ",
             "timeframe": "FIVE_MINUTE",
             "error": "Market data is empty"
         },
@@ -78,5 +78,5 @@
             "error": "Market data is empty"
         }
     ],
-    "saved_at": "2027-01-01T04:56:12.146841+00:00"
+    "saved_at": "2027-01-01T05:54:08.145391+00:00"
 }
