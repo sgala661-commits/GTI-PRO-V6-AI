@@ -1,30 +1,151 @@
 {
-    "scan_time": "2027-01-01T15:25:49.822815+05:30",
+    "scan_time": "2027-01-01T16:11:01.588781+05:30",
     "stocks_scanned": 5,
     "cash_stocks_available": 2846,
     "cash_stocks_scanned": 5,
     "signals": [
         {
-            "symbol": "ABB-EQ",
+            "symbol": "GFLLIMITED-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "market": "NSE CASH",
+            "setup": "EARLY BREAKOUT",
+            "signal": "WATCHLIST",
+            "direction": "BUY",
+            "score": 60,
+            "entry": 62.8,
+            "stop_loss": 62.53,
+            "target_1": 63.07,
+            "target_2": 63.35,
+            "atr": 0.18,
+            "resistance": 62.8,
+            "support": 62.35,
+            "ema20": 62.56,
+            "ema50": 62.51,
+            "rsi": 59.96,
+            "volume_ratio": 17.35,
+            "trend": "BULLISH",
+            "filters": {
+                "data_anomaly": "PASSED",
+                "false_breakout": "PASSED",
+                "volume_confirmation": "PASSED"
+            },
+            "paper_trading": true
+        },
+        {
+            "symbol": "GFLLIMITED-EQ",
             "timeframe": "FIFTEEN_MINUTE",
-            "signal": "MODERATE SELL",
+            "market": "NSE CASH",
+            "setup": "EARLY BREAKOUT",
+            "signal": "WATCHLIST",
+            "direction": "BUY",
+            "score": 60,
+            "entry": 62.8,
+            "stop_loss": 62.22,
+            "target_1": 63.38,
+            "target_2": 63.96,
+            "atr": 0.39,
+            "resistance": 62.95,
+            "support": 61.71,
+            "ema20": 62.48,
+            "ema50": 62.44,
+            "rsi": 56.55,
+            "volume_ratio": 4.22,
+            "trend": "BULLISH",
+            "filters": {
+                "data_anomaly": "PASSED",
+                "false_breakout": "PASSED",
+                "volume_confirmation": "PASSED"
+            },
+            "paper_trading": true
+        },
+        {
+            "symbol": "GHCL-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "market": "NSE CASH",
+            "setup": "EARLY BREAKDOWN",
+            "signal": "WATCHLIST",
             "direction": "SELL",
-            "score": 70,
-            "entry": 7489.5,
-            "stop_loss": 7519.98,
-            "target_1": 7459.02,
-            "target_2": 7428.55,
-            "target_3": 7398.07,
-            "quantity": 32,
-            "risk_amount": 1000.0,
-            "reward_risk": 2.0,
+            "score": 60,
+            "entry": 439.0,
+            "stop_loss": 440.35,
+            "target_1": 437.65,
+            "target_2": 436.3,
+            "atr": 0.9,
+            "resistance": 441.0,
+            "support": 439.0,
+            "ema20": 439.83,
+            "ema50": 440.3,
+            "rsi": 42.45,
+            "volume_ratio": 1.4,
             "trend": "BEARISH",
-            "bos": "BEARISH",
-            "choch": "NONE",
-            "liquidity_sweep": "NONE",
+            "filters": {
+                "data_anomaly": "PASSED",
+                "false_breakout": "PASSED",
+                "volume_confirmation": "PASSED"
+            },
+            "paper_trading": true
+        },
+        {
+            "symbol": "GHCL-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "market": "NSE CASH",
+            "setup": "EARLY BREAKDOWN",
+            "signal": "WATCHLIST",
+            "direction": "SELL",
+            "score": 60,
+            "entry": 439.0,
+            "stop_loss": 441.54,
+            "target_1": 436.46,
+            "target_2": 433.91,
+            "atr": 1.7,
+            "resistance": 447.0,
+            "support": 438.0,
+            "ema20": 440.23,
+            "ema50": 441.0,
+            "rsi": 42.96,
+            "volume_ratio": 1.57,
+            "trend": "BEARISH",
+            "filters": {
+                "data_anomaly": "PASSED",
+                "false_breakout": "PASSED",
+                "volume_confirmation": "PASSED"
+            },
+            "paper_trading": true
+        },
+        {
+            "symbol": "GICHSGFIN-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "market": "NSE CASH",
+            "setup": "EARLY BREAKOUT",
+            "signal": "WATCHLIST",
+            "direction": "BUY",
+            "score": 60,
+            "entry": 119.95,
+            "stop_loss": 119.08,
+            "target_1": 120.82,
+            "target_2": 121.69,
+            "atr": 0.58,
+            "resistance": 120.4,
+            "support": 118.08,
+            "ema20": 119.64,
+            "ema50": 119.46,
+            "rsi": 56.74,
+            "volume_ratio": 6.2,
+            "trend": "BULLISH",
+            "filters": {
+                "data_anomaly": "PASSED",
+                "false_breakout": "PASSED",
+                "volume_confirmation": "PASSED"
+            },
+            "paper_trading": true
+        },
+        {
+            "symbol": "ABB-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "signal": "NO TRADE",
+            "score": 50,
             "reasons": [
                 "Bearish EMA alignment",
-                "Bearish Break of Structure",
                 "Negative RSI momentum",
                 "Price below VWAP",
                 "High volume confirmation"
@@ -32,8 +153,8 @@
             "market": "F&O",
             "filter_status": "PASSED",
             "futures_analysis": {
-                "spot_price": 7489.5,
-                "futures_price": 7489.5,
+                "spot_price": 7505.0,
+                "futures_price": 7505.0,
                 "premium": 0.0,
                 "premium_percent": 0.0,
                 "oi_signal": "UNAVAILABLE",
@@ -42,195 +163,8 @@
             }
         },
         {
-            "symbol": "ABB-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "signal": "MODERATE SELL",
-            "direction": "SELL",
-            "score": 65,
-            "entry": 7491.0,
-            "stop_loss": 7506.24,
-            "target_1": 7475.76,
-            "target_2": 7460.52,
-            "target_3": 7445.28,
-            "quantity": 65,
-            "risk_amount": 1000.0,
-            "reward_risk": 2.0,
-            "trend": "BEARISH",
-            "bos": "BEARISH",
-            "choch": "NONE",
-            "liquidity_sweep": "NONE",
-            "reasons": [
-                "Bearish EMA alignment",
-                "Bearish Break of Structure",
-                "Negative RSI momentum",
-                "Price below VWAP"
-            ],
-            "market": "F&O",
-            "filter_status": "PASSED",
-            "futures_analysis": {
-                "spot_price": 7491.0,
-                "futures_price": 7491.0,
-                "premium": 0.0,
-                "premium_percent": 0.0,
-                "oi_signal": "UNAVAILABLE",
-                "volume_confirmation": "UNAVAILABLE",
-                "interpretation": "INSUFFICIENT DATA"
-            }
-        },
-        {
-            "symbol": "FORCEMOT-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "market": "NSE CASH",
-            "setup": "EARLY BREAKOUT",
-            "signal": "WATCHLIST",
-            "direction": "BUY",
-            "score": 60,
-            "entry": 28165.0,
-            "stop_loss": 28073.87,
-            "target_1": 28256.13,
-            "target_2": 28347.26,
-            "atr": 60.75,
-            "resistance": 28200.0,
-            "support": 28060.0,
-            "ema20": 28127.67,
-            "ema50": 28032.29,
-            "rsi": 56.63,
-            "volume_ratio": 3.95,
-            "trend": "BULLISH",
-            "filters": {
-                "data_anomaly": "PASSED",
-                "false_breakout": "PASSED",
-                "volume_confirmation": "PASSED"
-            },
-            "paper_trading": true
-        },
-        {
-            "symbol": "FORCEMOT-EQ",
+            "symbol": "ADANIENSOL-EQ",
             "timeframe": "FIFTEEN_MINUTE",
-            "market": "NSE CASH",
-            "setup": "EARLY BREAKOUT",
-            "signal": "WATCHLIST",
-            "direction": "BUY",
-            "score": 60,
-            "entry": 28120.0,
-            "stop_loss": 27921.26,
-            "target_1": 28318.74,
-            "target_2": 28517.47,
-            "atr": 132.49,
-            "resistance": 28355.0,
-            "support": 27760.0,
-            "ema20": 27974.19,
-            "ema50": 27534.07,
-            "rsi": 65.64,
-            "volume_ratio": 1.24,
-            "trend": "BULLISH",
-            "filters": {
-                "data_anomaly": "PASSED",
-                "false_breakout": "PASSED",
-                "volume_confirmation": "PASSED"
-            },
-            "paper_trading": true
-        },
-        {
-            "symbol": "FOSECOIND-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
-            "market": "NSE CASH",
-            "setup": "EARLY BREAKOUT",
-            "signal": "WATCHLIST",
-            "direction": "BUY",
-            "score": 60,
-            "entry": 6006.0,
-            "stop_loss": 5985.49,
-            "target_1": 6026.51,
-            "target_2": 6047.02,
-            "atr": 13.67,
-            "resistance": 6011.0,
-            "support": 5980.0,
-            "ema20": 5995.74,
-            "ema50": 5992.91,
-            "rsi": 56.53,
-            "volume_ratio": 3.36,
-            "trend": "BULLISH",
-            "filters": {
-                "data_anomaly": "PASSED",
-                "false_breakout": "PASSED",
-                "volume_confirmation": "PASSED"
-            },
-            "paper_trading": true
-        },
-        {
-            "symbol": "360ONE-EQ",
-            "timeframe": "FIVE_MINUTE",
-            "signal": "NO TRADE",
-            "score": 45,
-            "reasons": [
-                "Bearish EMA alignment",
-                "Buy-side liquidity sweep",
-                "Negative RSI momentum",
-                "Price above VWAP"
-            ],
-            "market": "F&O",
-            "filter_status": "PASSED",
-            "futures_analysis": {
-                "spot_price": 1291.4,
-                "futures_price": 1291.4,
-                "premium": 0.0,
-                "premium_percent": 0.0,
-                "oi_signal": "UNAVAILABLE",
-                "volume_confirmation": "UNAVAILABLE",
-                "interpretation": "INSUFFICIENT DATA"
-            }
-        },
-        {
-            "symbol": "ABCAPITAL-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
-            "signal": "NO TRADE",
-            "score": 30,
-            "reasons": [
-                "Bullish EMA alignment",
-                "Buy-side liquidity sweep",
-                "Positive RSI momentum",
-                "Price above VWAP",
-                "High volume confirmation"
-            ],
-            "market": "F&O",
-            "filter_status": "PASSED",
-            "futures_analysis": {
-                "spot_price": 412.15,
-                "futures_price": 412.15,
-                "premium": 0.0,
-                "premium_percent": 0.0,
-                "oi_signal": "UNAVAILABLE",
-                "volume_confirmation": "UNAVAILABLE",
-                "interpretation": "INSUFFICIENT DATA"
-            }
-        },
-        {
-            "symbol": "ACUTAAS-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
-            "signal": "NO TRADE",
-            "score": 30,
-            "reasons": [
-                "Bullish EMA alignment",
-                "Positive RSI momentum",
-                "Price below VWAP",
-                "High volume confirmation"
-            ],
-            "market": "F&O",
-            "filter_status": "PASSED",
-            "futures_analysis": {
-                "spot_price": 4307.0,
-                "futures_price": 4307.0,
-                "premium": 0.0,
-                "premium_percent": 0.0,
-                "oi_signal": "UNAVAILABLE",
-                "volume_confirmation": "UNAVAILABLE",
-                "interpretation": "INSUFFICIENT DATA"
-            }
-        },
-        {
-            "symbol": "ABCAPITAL-EQ",
-            "timeframe": "FIVE_MINUTE",
             "signal": "NO TRADE",
             "score": 25,
             "reasons": [
@@ -242,8 +176,32 @@
             "market": "F&O",
             "filter_status": "PASSED",
             "futures_analysis": {
-                "spot_price": 412.2,
-                "futures_price": 412.2,
+                "spot_price": 1236.0,
+                "futures_price": 1236.0,
+                "premium": 0.0,
+                "premium_percent": 0.0,
+                "oi_signal": "UNAVAILABLE",
+                "volume_confirmation": "UNAVAILABLE",
+                "interpretation": "INSUFFICIENT DATA"
+            }
+        },
+        {
+            "symbol": "360ONE-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "signal": "NO TRADE",
+            "score": 10,
+            "reasons": [
+                "Bearish EMA alignment",
+                "Positive RSI momentum",
+                "Price above VWAP",
+                "High volume confirmation",
+                "Fewer than 3 independent confirmations"
+            ],
+            "market": "F&O",
+            "filter_status": "PASSED",
+            "futures_analysis": {
+                "spot_price": 1292.0,
+                "futures_price": 1292.0,
                 "premium": 0.0,
                 "premium_percent": 0.0,
                 "oi_signal": "UNAVAILABLE",
@@ -261,22 +219,40 @@
         },
         {
             "market": "F&O",
+            "symbol": "ABB-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "market": "F&O",
+            "symbol": "ABCAPITAL-EQ",
+            "timeframe": "FIVE_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "market": "F&O",
+            "symbol": "ABCAPITAL-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
+            "error": "Market data is empty"
+        },
+        {
+            "market": "F&O",
             "symbol": "ACUTAAS-EQ",
             "timeframe": "FIVE_MINUTE",
             "error": "Market data is empty"
         },
         {
             "market": "F&O",
-            "symbol": "ADANIENSOL-EQ",
-            "timeframe": "FIVE_MINUTE",
+            "symbol": "ACUTAAS-EQ",
+            "timeframe": "FIFTEEN_MINUTE",
             "error": "Market data is empty"
         },
         {
             "market": "F&O",
             "symbol": "ADANIENSOL-EQ",
-            "timeframe": "FIFTEEN_MINUTE",
+            "timeframe": "FIVE_MINUTE",
             "error": "Market data is empty"
         }
     ],
-    "saved_at": "2027-01-01T09:56:32.198296+00:00"
+    "saved_at": "2027-01-01T10:41:35.206949+00:00"
 }
